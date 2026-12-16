@@ -14,6 +14,7 @@ Structure (assumptions A1, A4, A6 documented in the report):
 from .keyschedule import round_keys, NUM_ROUNDS
 from .message import process_message, final_permutation
 from .round_function import round_function
+from .utils import validate_block_hex
 
 
 def xor_hex32(a, b):
@@ -72,5 +73,35 @@ def encrypt(plaintext_hex, master_key_hex):
     (see 'ciphertext' for the 64-hex ciphertext)."""
     keys = round_keys(master_key_hex)
     result = encrypt_with_round_keys(plaintext_hex, keys)
+    result["round_keys"] = keys
+    return result
+
+
+def decrypt_with_round_keys(ciphertext_hex, keys):
+    """Decrypt one 256-bit block. `keys` are K1..K16 in ENCRYPTION order.
+
+    A Feistel network is undone by running the same engine with the round
+    keys reversed (K16 first, K1 last). F is never inverted.
+    """
+    ciphertext = validate_block_hex(ciphertext_hex, "ciphertext")
+    if len(keys) != NUM_ROUNDS:
+        raise ValueError(f"expected {NUM_ROUNDS} round keys")
+    run = encrypt_with_round_keys(ciphertext, list(reversed(keys)))
+    return {
+        "ciphertext": ciphertext,
+        "ip_trace": run["ip_trace"],
+        "permuted_segments": run["permuted_segments"],
+        "pair_traces": run["pair_traces"],
+        "preoutput": run["preoutput"],
+        "fp_trace": run["fp_trace"],
+        "plaintext_segments": run["ciphertext_segments"],
+        "plaintext": run["ciphertext"],
+    }
+
+
+def decrypt(ciphertext_hex, master_key_hex):
+    """Full HBEA decryption: 64-hex ciphertext + 64-hex master key."""
+    keys = round_keys(master_key_hex)
+    result = decrypt_with_round_keys(ciphertext_hex, keys)
     result["round_keys"] = keys
     return result

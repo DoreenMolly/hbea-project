@@ -115,3 +115,4 @@ def test_tc03_vs_tc05_one_key_bit_changes_ciphertext():
     a = encrypt(TC03_P, TC03_K)["ciphertext"]
     b = encrypt(TC05_P, TC05_K)["ciphertext"]
     assert a != b
+    
