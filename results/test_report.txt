@@ -1,0 +1,991 @@
+HBEA functional test report
+
+======================================================================
+TC-01  key id: K-ZERO
+======================================================================
+master key: 0000000000000000000000000000000000000000000000000000000000000000
+plaintext : 0000000000000000000000000000000000000000000000000000000000000000
+M-Seg1..8 : 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+
+-- Key schedule --
+  K01 segs=(1,2) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K02 segs=(2,3) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K03 segs=(3,4) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K04 segs=(4,5) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K05 segs=(5,6) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K06 segs=(6,7) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K07 segs=(7,8) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K08 segs=(8,1) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K09 segs=(1,4) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K10 segs=(2,5) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K11 segs=(3,6) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K12 segs=(4,7) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K13 segs=(5,8) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K14 segs=(6,1) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K15 segs=(7,2) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K16 segs=(8,3) Ea=000000000000 Eb=000000000000 XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+
+-- Encryption --
+IP pair 1: 0000000000000000 -> 0000000000000000
+IP pair 2: 0000000000000000 -> 0000000000000000
+IP pair 3: 0000000000000000 -> 0000000000000000
+IP pair 4: 0000000000000000 -> 0000000000000000
+
+Pair 1: start L=00000000 R=00000000
+  R01 L_in=00000000 R_in=00000000 K=f5fd0e95825b E=000000000000 XOR=f5fd0e95825b S=652ace4e P=1976c27c L_out=00000000 R_out=1976c27c
+  R02 L_in=00000000 R_in=1976c27c K=f5fd0e95825b E=0f2bad6043f8 XOR=fad6a3f5c1a3 S=044f55e1 P=a0553c59 L_out=1976c27c R_out=a0553c59
+  R03 L_in=1976c27c R_in=a0553c59 K=f5fd0e95825b E=d002aa9f82f3 XOR=25ffa40a00a8 S=e579c9b9 P=9f85ee55 L_out=a0553c59 R_out=86f32c29
+  R04 L_in=a0553c59 R_in=86f32c29 K=f5fd0e95825b E=c0d7a6958153 XOR=352aa8000308 S=d7fc2c86 P=5483d1ff L_out=86f32c29 R_out=f4d6eda6
+  R05 L_in=86f32c29 R_in=f4d6eda6 K=f5fd0e95825b E=7a96ad75bd0d XOR=8f6ba3e03f56 S=c60f6f3e P=dae6b4f8 L_out=f4d6eda6 R_out=5c1598d1
+  R06 L_in=f4d6eda6 R_in=5c1598d1 K=f5fd0e95825b E=af80abcf16a2 XOR=5a7da55a94f9 S=c1c0f933 P=3387ed80 L_out=5c1598d1 R_out=c7510026
+  R07 L_in=5c1598d1 R_in=c7510026 K=f5fd0e95825b E=60eaa280010d XOR=9517ac158356 S=8c872e1e P=9aea11b8 L_out=c7510026 R_out=c6ff8969
+  R08 L_in=c7510026 R_in=c6ff8969 K=f5fd0e95825b E=e0d7ffc52b53 XOR=152af150a908 S=779932b6 P=e622c7f3 L_out=c6ff8969 R_out=2173c7d5
+  R09 L_in=c6ff8969 R_in=2173c7d5 K=f5fd0e95825b E=902ba7e0feaa XOR=65d6a9757cf1 S=9b4a8e5f P=5bfb486a L_out=2173c7d5 R_out=9d04c103
+  R10 L_in=2173c7d5 R_in=9d04c103 K=f5fd0e95825b E=cfa809602807 XOR=3a5507f5aa5c S=8ac5571c P=eaad3128 L_out=9d04c103 R_out=cbdef6fd
+  R11 L_in=9d04c103 R_in=cbdef6fd K=f5fd0e95825b E=e57efd7ad7fb XOR=1083f3ef55a0 S=d6a44177 P=4296bd36 L_out=cbdef6fd R_out=df927c35
+  R12 L_in=cbdef6fd R_in=df927c35 K=f5fd0e95825b E=effca43f81ab XOR=1a01aaaa03f0 S=10ebd9a0 P=b1452547 L_out=df927c35 R_out=7a9bd3ba
+  R13 L_in=df927c35 R_in=7a9bd3ba K=f5fd0e95825b E=3f54f7ea7df4 XOR=caa9f97fffaf S=c40c6d2d P=1884bcf8 L_out=7a9bd3ba R_out=c716c0cd
+  R14 L_in=7a9bd3ba R_in=c716c0cd K=f5fd0e95825b E=e0e8ad60165b XOR=1515a3f59400 S=7c7f503d P=ae4d9e76 L_out=c716c0cd R_out=d4d64dcc
+  R15 L_in=c716c0cd R_in=d4d64dcc K=f5fd0e95825b E=6a96ac25be59 XOR=9f6ba2b03c02 S=26067fa2 P=70663699 L_out=d4d64dcc R_out=b770f654
+  R16 L_in=d4d64dcc R_in=b770f654 K=f5fd0e95825b E=5aeba17ac2a9 XOR=af16afef40f2 S=9b484406 P=408f406a L_out=b770f654 R_out=94590da6
+
+Pair 2: start L=00000000 R=00000000
+  R01 L_in=00000000 R_in=00000000 K=f5fd0e95825b E=000000000000 XOR=f5fd0e95825b S=652ace4e P=1976c27c L_out=00000000 R_out=1976c27c
+  R02 L_in=00000000 R_in=1976c27c K=f5fd0e95825b E=0f2bad6043f8 XOR=fad6a3f5c1a3 S=044f55e1 P=a0553c59 L_out=1976c27c R_out=a0553c59
+  R03 L_in=1976c27c R_in=a0553c59 K=f5fd0e95825b E=d002aa9f82f3 XOR=25ffa40a00a8 S=e579c9b9 P=9f85ee55 L_out=a0553c59 R_out=86f32c29
+  R04 L_in=a0553c59 R_in=86f32c29 K=f5fd0e95825b E=c0d7a6958153 XOR=352aa8000308 S=d7fc2c86 P=5483d1ff L_out=86f32c29 R_out=f4d6eda6
+  R05 L_in=86f32c29 R_in=f4d6eda6 K=f5fd0e95825b E=7a96ad75bd0d XOR=8f6ba3e03f56 S=c60f6f3e P=dae6b4f8 L_out=f4d6eda6 R_out=5c1598d1
+  R06 L_in=f4d6eda6 R_in=5c1598d1 K=f5fd0e95825b E=af80abcf16a2 XOR=5a7da55a94f9 S=c1c0f933 P=3387ed80 L_out=5c1598d1 R_out=c7510026
+  R07 L_in=5c1598d1 R_in=c7510026 K=f5fd0e95825b E=60eaa280010d XOR=9517ac158356 S=8c872e1e P=9aea11b8 L_out=c7510026 R_out=c6ff8969
+  R08 L_in=c7510026 R_in=c6ff8969 K=f5fd0e95825b E=e0d7ffc52b53 XOR=152af150a908 S=779932b6 P=e622c7f3 L_out=c6ff8969 R_out=2173c7d5
+  R09 L_in=c6ff8969 R_in=2173c7d5 K=f5fd0e95825b E=902ba7e0feaa XOR=65d6a9757cf1 S=9b4a8e5f P=5bfb486a L_out=2173c7d5 R_out=9d04c103
+  R10 L_in=2173c7d5 R_in=9d04c103 K=f5fd0e95825b E=cfa809602807 XOR=3a5507f5aa5c S=8ac5571c P=eaad3128 L_out=9d04c103 R_out=cbdef6fd
+  R11 L_in=9d04c103 R_in=cbdef6fd K=f5fd0e95825b E=e57efd7ad7fb XOR=1083f3ef55a0 S=d6a44177 P=4296bd36 L_out=cbdef6fd R_out=df927c35
+  R12 L_in=cbdef6fd R_in=df927c35 K=f5fd0e95825b E=effca43f81ab XOR=1a01aaaa03f0 S=10ebd9a0 P=b1452547 L_out=df927c35 R_out=7a9bd3ba
+  R13 L_in=df927c35 R_in=7a9bd3ba K=f5fd0e95825b E=3f54f7ea7df4 XOR=caa9f97fffaf S=c40c6d2d P=1884bcf8 L_out=7a9bd3ba R_out=c716c0cd
+  R14 L_in=7a9bd3ba R_in=c716c0cd K=f5fd0e95825b E=e0e8ad60165b XOR=1515a3f59400 S=7c7f503d P=ae4d9e76 L_out=c716c0cd R_out=d4d64dcc
+  R15 L_in=c716c0cd R_in=d4d64dcc K=f5fd0e95825b E=6a96ac25be59 XOR=9f6ba2b03c02 S=26067fa2 P=70663699 L_out=d4d64dcc R_out=b770f654
+  R16 L_in=d4d64dcc R_in=b770f654 K=f5fd0e95825b E=5aeba17ac2a9 XOR=af16afef40f2 S=9b484406 P=408f406a L_out=b770f654 R_out=94590da6
+
+Pair 3: start L=00000000 R=00000000
+  R01 L_in=00000000 R_in=00000000 K=f5fd0e95825b E=000000000000 XOR=f5fd0e95825b S=652ace4e P=1976c27c L_out=00000000 R_out=1976c27c
+  R02 L_in=00000000 R_in=1976c27c K=f5fd0e95825b E=0f2bad6043f8 XOR=fad6a3f5c1a3 S=044f55e1 P=a0553c59 L_out=1976c27c R_out=a0553c59
+  R03 L_in=1976c27c R_in=a0553c59 K=f5fd0e95825b E=d002aa9f82f3 XOR=25ffa40a00a8 S=e579c9b9 P=9f85ee55 L_out=a0553c59 R_out=86f32c29
+  R04 L_in=a0553c59 R_in=86f32c29 K=f5fd0e95825b E=c0d7a6958153 XOR=352aa8000308 S=d7fc2c86 P=5483d1ff L_out=86f32c29 R_out=f4d6eda6
+  R05 L_in=86f32c29 R_in=f4d6eda6 K=f5fd0e95825b E=7a96ad75bd0d XOR=8f6ba3e03f56 S=c60f6f3e P=dae6b4f8 L_out=f4d6eda6 R_out=5c1598d1
+  R06 L_in=f4d6eda6 R_in=5c1598d1 K=f5fd0e95825b E=af80abcf16a2 XOR=5a7da55a94f9 S=c1c0f933 P=3387ed80 L_out=5c1598d1 R_out=c7510026
+  R07 L_in=5c1598d1 R_in=c7510026 K=f5fd0e95825b E=60eaa280010d XOR=9517ac158356 S=8c872e1e P=9aea11b8 L_out=c7510026 R_out=c6ff8969
+  R08 L_in=c7510026 R_in=c6ff8969 K=f5fd0e95825b E=e0d7ffc52b53 XOR=152af150a908 S=779932b6 P=e622c7f3 L_out=c6ff8969 R_out=2173c7d5
+  R09 L_in=c6ff8969 R_in=2173c7d5 K=f5fd0e95825b E=902ba7e0feaa XOR=65d6a9757cf1 S=9b4a8e5f P=5bfb486a L_out=2173c7d5 R_out=9d04c103
+  R10 L_in=2173c7d5 R_in=9d04c103 K=f5fd0e95825b E=cfa809602807 XOR=3a5507f5aa5c S=8ac5571c P=eaad3128 L_out=9d04c103 R_out=cbdef6fd
+  R11 L_in=9d04c103 R_in=cbdef6fd K=f5fd0e95825b E=e57efd7ad7fb XOR=1083f3ef55a0 S=d6a44177 P=4296bd36 L_out=cbdef6fd R_out=df927c35
+  R12 L_in=cbdef6fd R_in=df927c35 K=f5fd0e95825b E=effca43f81ab XOR=1a01aaaa03f0 S=10ebd9a0 P=b1452547 L_out=df927c35 R_out=7a9bd3ba
+  R13 L_in=df927c35 R_in=7a9bd3ba K=f5fd0e95825b E=3f54f7ea7df4 XOR=caa9f97fffaf S=c40c6d2d P=1884bcf8 L_out=7a9bd3ba R_out=c716c0cd
+  R14 L_in=7a9bd3ba R_in=c716c0cd K=f5fd0e95825b E=e0e8ad60165b XOR=1515a3f59400 S=7c7f503d P=ae4d9e76 L_out=c716c0cd R_out=d4d64dcc
+  R15 L_in=c716c0cd R_in=d4d64dcc K=f5fd0e95825b E=6a96ac25be59 XOR=9f6ba2b03c02 S=26067fa2 P=70663699 L_out=d4d64dcc R_out=b770f654
+  R16 L_in=d4d64dcc R_in=b770f654 K=f5fd0e95825b E=5aeba17ac2a9 XOR=af16afef40f2 S=9b484406 P=408f406a L_out=b770f654 R_out=94590da6
+
+Pair 4: start L=00000000 R=00000000
+  R01 L_in=00000000 R_in=00000000 K=f5fd0e95825b E=000000000000 XOR=f5fd0e95825b S=652ace4e P=1976c27c L_out=00000000 R_out=1976c27c
+  R02 L_in=00000000 R_in=1976c27c K=f5fd0e95825b E=0f2bad6043f8 XOR=fad6a3f5c1a3 S=044f55e1 P=a0553c59 L_out=1976c27c R_out=a0553c59
+  R03 L_in=1976c27c R_in=a0553c59 K=f5fd0e95825b E=d002aa9f82f3 XOR=25ffa40a00a8 S=e579c9b9 P=9f85ee55 L_out=a0553c59 R_out=86f32c29
+  R04 L_in=a0553c59 R_in=86f32c29 K=f5fd0e95825b E=c0d7a6958153 XOR=352aa8000308 S=d7fc2c86 P=5483d1ff L_out=86f32c29 R_out=f4d6eda6
+  R05 L_in=86f32c29 R_in=f4d6eda6 K=f5fd0e95825b E=7a96ad75bd0d XOR=8f6ba3e03f56 S=c60f6f3e P=dae6b4f8 L_out=f4d6eda6 R_out=5c1598d1
+  R06 L_in=f4d6eda6 R_in=5c1598d1 K=f5fd0e95825b E=af80abcf16a2 XOR=5a7da55a94f9 S=c1c0f933 P=3387ed80 L_out=5c1598d1 R_out=c7510026
+  R07 L_in=5c1598d1 R_in=c7510026 K=f5fd0e95825b E=60eaa280010d XOR=9517ac158356 S=8c872e1e P=9aea11b8 L_out=c7510026 R_out=c6ff8969
+  R08 L_in=c7510026 R_in=c6ff8969 K=f5fd0e95825b E=e0d7ffc52b53 XOR=152af150a908 S=779932b6 P=e622c7f3 L_out=c6ff8969 R_out=2173c7d5
+  R09 L_in=c6ff8969 R_in=2173c7d5 K=f5fd0e95825b E=902ba7e0feaa XOR=65d6a9757cf1 S=9b4a8e5f P=5bfb486a L_out=2173c7d5 R_out=9d04c103
+  R10 L_in=2173c7d5 R_in=9d04c103 K=f5fd0e95825b E=cfa809602807 XOR=3a5507f5aa5c S=8ac5571c P=eaad3128 L_out=9d04c103 R_out=cbdef6fd
+  R11 L_in=9d04c103 R_in=cbdef6fd K=f5fd0e95825b E=e57efd7ad7fb XOR=1083f3ef55a0 S=d6a44177 P=4296bd36 L_out=cbdef6fd R_out=df927c35
+  R12 L_in=cbdef6fd R_in=df927c35 K=f5fd0e95825b E=effca43f81ab XOR=1a01aaaa03f0 S=10ebd9a0 P=b1452547 L_out=df927c35 R_out=7a9bd3ba
+  R13 L_in=df927c35 R_in=7a9bd3ba K=f5fd0e95825b E=3f54f7ea7df4 XOR=caa9f97fffaf S=c40c6d2d P=1884bcf8 L_out=7a9bd3ba R_out=c716c0cd
+  R14 L_in=7a9bd3ba R_in=c716c0cd K=f5fd0e95825b E=e0e8ad60165b XOR=1515a3f59400 S=7c7f503d P=ae4d9e76 L_out=c716c0cd R_out=d4d64dcc
+  R15 L_in=c716c0cd R_in=d4d64dcc K=f5fd0e95825b E=6a96ac25be59 XOR=9f6ba2b03c02 S=26067fa2 P=70663699 L_out=d4d64dcc R_out=b770f654
+  R16 L_in=d4d64dcc R_in=b770f654 K=f5fd0e95825b E=5aeba17ac2a9 XOR=af16afef40f2 S=9b484406 P=408f406a L_out=b770f654 R_out=94590da6
+IP^-1 pair 1: 94590da6b770f654 -> 9489cf14faa93ac9
+IP^-1 pair 2: 94590da6b770f654 -> 9489cf14faa93ac9
+IP^-1 pair 3: 94590da6b770f654 -> 9489cf14faa93ac9
+IP^-1 pair 4: 94590da6b770f654 -> 9489cf14faa93ac9
+
+-- Decryption --
+IP pair 1: 9489cf14faa93ac9 -> 94590da6b770f654
+IP pair 2: 9489cf14faa93ac9 -> 94590da6b770f654
+IP pair 3: 9489cf14faa93ac9 -> 94590da6b770f654
+IP pair 4: 9489cf14faa93ac9 -> 94590da6b770f654
+
+Pair 1: start L=94590da6 R=b770f654
+  R01 L_in=94590da6 R_in=b770f654 K=f5fd0e95825b E=5aeba17ac2a9 XOR=af16afef40f2 S=9b484406 P=408f406a L_out=b770f654 R_out=d4d64dcc
+  R02 L_in=b770f654 R_in=d4d64dcc K=f5fd0e95825b E=6a96ac25be59 XOR=9f6ba2b03c02 S=26067fa2 P=70663699 L_out=d4d64dcc R_out=c716c0cd
+  R03 L_in=d4d64dcc R_in=c716c0cd K=f5fd0e95825b E=e0e8ad60165b XOR=1515a3f59400 S=7c7f503d P=ae4d9e76 L_out=c716c0cd R_out=7a9bd3ba
+  R04 L_in=c716c0cd R_in=7a9bd3ba K=f5fd0e95825b E=3f54f7ea7df4 XOR=caa9f97fffaf S=c40c6d2d P=1884bcf8 L_out=7a9bd3ba R_out=df927c35
+  R05 L_in=7a9bd3ba R_in=df927c35 K=f5fd0e95825b E=effca43f81ab XOR=1a01aaaa03f0 S=10ebd9a0 P=b1452547 L_out=df927c35 R_out=cbdef6fd
+  R06 L_in=df927c35 R_in=cbdef6fd K=f5fd0e95825b E=e57efd7ad7fb XOR=1083f3ef55a0 S=d6a44177 P=4296bd36 L_out=cbdef6fd R_out=9d04c103
+  R07 L_in=cbdef6fd R_in=9d04c103 K=f5fd0e95825b E=cfa809602807 XOR=3a5507f5aa5c S=8ac5571c P=eaad3128 L_out=9d04c103 R_out=2173c7d5
+  R08 L_in=9d04c103 R_in=2173c7d5 K=f5fd0e95825b E=902ba7e0feaa XOR=65d6a9757cf1 S=9b4a8e5f P=5bfb486a L_out=2173c7d5 R_out=c6ff8969
+  R09 L_in=2173c7d5 R_in=c6ff8969 K=f5fd0e95825b E=e0d7ffc52b53 XOR=152af150a908 S=779932b6 P=e622c7f3 L_out=c6ff8969 R_out=c7510026
+  R10 L_in=c6ff8969 R_in=c7510026 K=f5fd0e95825b E=60eaa280010d XOR=9517ac158356 S=8c872e1e P=9aea11b8 L_out=c7510026 R_out=5c1598d1
+  R11 L_in=c7510026 R_in=5c1598d1 K=f5fd0e95825b E=af80abcf16a2 XOR=5a7da55a94f9 S=c1c0f933 P=3387ed80 L_out=5c1598d1 R_out=f4d6eda6
+  R12 L_in=5c1598d1 R_in=f4d6eda6 K=f5fd0e95825b E=7a96ad75bd0d XOR=8f6ba3e03f56 S=c60f6f3e P=dae6b4f8 L_out=f4d6eda6 R_out=86f32c29
+  R13 L_in=f4d6eda6 R_in=86f32c29 K=f5fd0e95825b E=c0d7a6958153 XOR=352aa8000308 S=d7fc2c86 P=5483d1ff L_out=86f32c29 R_out=a0553c59
+  R14 L_in=86f32c29 R_in=a0553c59 K=f5fd0e95825b E=d002aa9f82f3 XOR=25ffa40a00a8 S=e579c9b9 P=9f85ee55 L_out=a0553c59 R_out=1976c27c
+  R15 L_in=a0553c59 R_in=1976c27c K=f5fd0e95825b E=0f2bad6043f8 XOR=fad6a3f5c1a3 S=044f55e1 P=a0553c59 L_out=1976c27c R_out=00000000
+  R16 L_in=1976c27c R_in=00000000 K=f5fd0e95825b E=000000000000 XOR=f5fd0e95825b S=652ace4e P=1976c27c L_out=00000000 R_out=00000000
+
+Pair 2: start L=94590da6 R=b770f654
+  R01 L_in=94590da6 R_in=b770f654 K=f5fd0e95825b E=5aeba17ac2a9 XOR=af16afef40f2 S=9b484406 P=408f406a L_out=b770f654 R_out=d4d64dcc
+  R02 L_in=b770f654 R_in=d4d64dcc K=f5fd0e95825b E=6a96ac25be59 XOR=9f6ba2b03c02 S=26067fa2 P=70663699 L_out=d4d64dcc R_out=c716c0cd
+  R03 L_in=d4d64dcc R_in=c716c0cd K=f5fd0e95825b E=e0e8ad60165b XOR=1515a3f59400 S=7c7f503d P=ae4d9e76 L_out=c716c0cd R_out=7a9bd3ba
+  R04 L_in=c716c0cd R_in=7a9bd3ba K=f5fd0e95825b E=3f54f7ea7df4 XOR=caa9f97fffaf S=c40c6d2d P=1884bcf8 L_out=7a9bd3ba R_out=df927c35
+  R05 L_in=7a9bd3ba R_in=df927c35 K=f5fd0e95825b E=effca43f81ab XOR=1a01aaaa03f0 S=10ebd9a0 P=b1452547 L_out=df927c35 R_out=cbdef6fd
+  R06 L_in=df927c35 R_in=cbdef6fd K=f5fd0e95825b E=e57efd7ad7fb XOR=1083f3ef55a0 S=d6a44177 P=4296bd36 L_out=cbdef6fd R_out=9d04c103
+  R07 L_in=cbdef6fd R_in=9d04c103 K=f5fd0e95825b E=cfa809602807 XOR=3a5507f5aa5c S=8ac5571c P=eaad3128 L_out=9d04c103 R_out=2173c7d5
+  R08 L_in=9d04c103 R_in=2173c7d5 K=f5fd0e95825b E=902ba7e0feaa XOR=65d6a9757cf1 S=9b4a8e5f P=5bfb486a L_out=2173c7d5 R_out=c6ff8969
+  R09 L_in=2173c7d5 R_in=c6ff8969 K=f5fd0e95825b E=e0d7ffc52b53 XOR=152af150a908 S=779932b6 P=e622c7f3 L_out=c6ff8969 R_out=c7510026
+  R10 L_in=c6ff8969 R_in=c7510026 K=f5fd0e95825b E=60eaa280010d XOR=9517ac158356 S=8c872e1e P=9aea11b8 L_out=c7510026 R_out=5c1598d1
+  R11 L_in=c7510026 R_in=5c1598d1 K=f5fd0e95825b E=af80abcf16a2 XOR=5a7da55a94f9 S=c1c0f933 P=3387ed80 L_out=5c1598d1 R_out=f4d6eda6
+  R12 L_in=5c1598d1 R_in=f4d6eda6 K=f5fd0e95825b E=7a96ad75bd0d XOR=8f6ba3e03f56 S=c60f6f3e P=dae6b4f8 L_out=f4d6eda6 R_out=86f32c29
+  R13 L_in=f4d6eda6 R_in=86f32c29 K=f5fd0e95825b E=c0d7a6958153 XOR=352aa8000308 S=d7fc2c86 P=5483d1ff L_out=86f32c29 R_out=a0553c59
+  R14 L_in=86f32c29 R_in=a0553c59 K=f5fd0e95825b E=d002aa9f82f3 XOR=25ffa40a00a8 S=e579c9b9 P=9f85ee55 L_out=a0553c59 R_out=1976c27c
+  R15 L_in=a0553c59 R_in=1976c27c K=f5fd0e95825b E=0f2bad6043f8 XOR=fad6a3f5c1a3 S=044f55e1 P=a0553c59 L_out=1976c27c R_out=00000000
+  R16 L_in=1976c27c R_in=00000000 K=f5fd0e95825b E=000000000000 XOR=f5fd0e95825b S=652ace4e P=1976c27c L_out=00000000 R_out=00000000
+
+Pair 3: start L=94590da6 R=b770f654
+  R01 L_in=94590da6 R_in=b770f654 K=f5fd0e95825b E=5aeba17ac2a9 XOR=af16afef40f2 S=9b484406 P=408f406a L_out=b770f654 R_out=d4d64dcc
+  R02 L_in=b770f654 R_in=d4d64dcc K=f5fd0e95825b E=6a96ac25be59 XOR=9f6ba2b03c02 S=26067fa2 P=70663699 L_out=d4d64dcc R_out=c716c0cd
+  R03 L_in=d4d64dcc R_in=c716c0cd K=f5fd0e95825b E=e0e8ad60165b XOR=1515a3f59400 S=7c7f503d P=ae4d9e76 L_out=c716c0cd R_out=7a9bd3ba
+  R04 L_in=c716c0cd R_in=7a9bd3ba K=f5fd0e95825b E=3f54f7ea7df4 XOR=caa9f97fffaf S=c40c6d2d P=1884bcf8 L_out=7a9bd3ba R_out=df927c35
+  R05 L_in=7a9bd3ba R_in=df927c35 K=f5fd0e95825b E=effca43f81ab XOR=1a01aaaa03f0 S=10ebd9a0 P=b1452547 L_out=df927c35 R_out=cbdef6fd
+  R06 L_in=df927c35 R_in=cbdef6fd K=f5fd0e95825b E=e57efd7ad7fb XOR=1083f3ef55a0 S=d6a44177 P=4296bd36 L_out=cbdef6fd R_out=9d04c103
+  R07 L_in=cbdef6fd R_in=9d04c103 K=f5fd0e95825b E=cfa809602807 XOR=3a5507f5aa5c S=8ac5571c P=eaad3128 L_out=9d04c103 R_out=2173c7d5
+  R08 L_in=9d04c103 R_in=2173c7d5 K=f5fd0e95825b E=902ba7e0feaa XOR=65d6a9757cf1 S=9b4a8e5f P=5bfb486a L_out=2173c7d5 R_out=c6ff8969
+  R09 L_in=2173c7d5 R_in=c6ff8969 K=f5fd0e95825b E=e0d7ffc52b53 XOR=152af150a908 S=779932b6 P=e622c7f3 L_out=c6ff8969 R_out=c7510026
+  R10 L_in=c6ff8969 R_in=c7510026 K=f5fd0e95825b E=60eaa280010d XOR=9517ac158356 S=8c872e1e P=9aea11b8 L_out=c7510026 R_out=5c1598d1
+  R11 L_in=c7510026 R_in=5c1598d1 K=f5fd0e95825b E=af80abcf16a2 XOR=5a7da55a94f9 S=c1c0f933 P=3387ed80 L_out=5c1598d1 R_out=f4d6eda6
+  R12 L_in=5c1598d1 R_in=f4d6eda6 K=f5fd0e95825b E=7a96ad75bd0d XOR=8f6ba3e03f56 S=c60f6f3e P=dae6b4f8 L_out=f4d6eda6 R_out=86f32c29
+  R13 L_in=f4d6eda6 R_in=86f32c29 K=f5fd0e95825b E=c0d7a6958153 XOR=352aa8000308 S=d7fc2c86 P=5483d1ff L_out=86f32c29 R_out=a0553c59
+  R14 L_in=86f32c29 R_in=a0553c59 K=f5fd0e95825b E=d002aa9f82f3 XOR=25ffa40a00a8 S=e579c9b9 P=9f85ee55 L_out=a0553c59 R_out=1976c27c
+  R15 L_in=a0553c59 R_in=1976c27c K=f5fd0e95825b E=0f2bad6043f8 XOR=fad6a3f5c1a3 S=044f55e1 P=a0553c59 L_out=1976c27c R_out=00000000
+  R16 L_in=1976c27c R_in=00000000 K=f5fd0e95825b E=000000000000 XOR=f5fd0e95825b S=652ace4e P=1976c27c L_out=00000000 R_out=00000000
+
+Pair 4: start L=94590da6 R=b770f654
+  R01 L_in=94590da6 R_in=b770f654 K=f5fd0e95825b E=5aeba17ac2a9 XOR=af16afef40f2 S=9b484406 P=408f406a L_out=b770f654 R_out=d4d64dcc
+  R02 L_in=b770f654 R_in=d4d64dcc K=f5fd0e95825b E=6a96ac25be59 XOR=9f6ba2b03c02 S=26067fa2 P=70663699 L_out=d4d64dcc R_out=c716c0cd
+  R03 L_in=d4d64dcc R_in=c716c0cd K=f5fd0e95825b E=e0e8ad60165b XOR=1515a3f59400 S=7c7f503d P=ae4d9e76 L_out=c716c0cd R_out=7a9bd3ba
+  R04 L_in=c716c0cd R_in=7a9bd3ba K=f5fd0e95825b E=3f54f7ea7df4 XOR=caa9f97fffaf S=c40c6d2d P=1884bcf8 L_out=7a9bd3ba R_out=df927c35
+  R05 L_in=7a9bd3ba R_in=df927c35 K=f5fd0e95825b E=effca43f81ab XOR=1a01aaaa03f0 S=10ebd9a0 P=b1452547 L_out=df927c35 R_out=cbdef6fd
+  R06 L_in=df927c35 R_in=cbdef6fd K=f5fd0e95825b E=e57efd7ad7fb XOR=1083f3ef55a0 S=d6a44177 P=4296bd36 L_out=cbdef6fd R_out=9d04c103
+  R07 L_in=cbdef6fd R_in=9d04c103 K=f5fd0e95825b E=cfa809602807 XOR=3a5507f5aa5c S=8ac5571c P=eaad3128 L_out=9d04c103 R_out=2173c7d5
+  R08 L_in=9d04c103 R_in=2173c7d5 K=f5fd0e95825b E=902ba7e0feaa XOR=65d6a9757cf1 S=9b4a8e5f P=5bfb486a L_out=2173c7d5 R_out=c6ff8969
+  R09 L_in=2173c7d5 R_in=c6ff8969 K=f5fd0e95825b E=e0d7ffc52b53 XOR=152af150a908 S=779932b6 P=e622c7f3 L_out=c6ff8969 R_out=c7510026
+  R10 L_in=c6ff8969 R_in=c7510026 K=f5fd0e95825b E=60eaa280010d XOR=9517ac158356 S=8c872e1e P=9aea11b8 L_out=c7510026 R_out=5c1598d1
+  R11 L_in=c7510026 R_in=5c1598d1 K=f5fd0e95825b E=af80abcf16a2 XOR=5a7da55a94f9 S=c1c0f933 P=3387ed80 L_out=5c1598d1 R_out=f4d6eda6
+  R12 L_in=5c1598d1 R_in=f4d6eda6 K=f5fd0e95825b E=7a96ad75bd0d XOR=8f6ba3e03f56 S=c60f6f3e P=dae6b4f8 L_out=f4d6eda6 R_out=86f32c29
+  R13 L_in=f4d6eda6 R_in=86f32c29 K=f5fd0e95825b E=c0d7a6958153 XOR=352aa8000308 S=d7fc2c86 P=5483d1ff L_out=86f32c29 R_out=a0553c59
+  R14 L_in=86f32c29 R_in=a0553c59 K=f5fd0e95825b E=d002aa9f82f3 XOR=25ffa40a00a8 S=e579c9b9 P=9f85ee55 L_out=a0553c59 R_out=1976c27c
+  R15 L_in=a0553c59 R_in=1976c27c K=f5fd0e95825b E=0f2bad6043f8 XOR=fad6a3f5c1a3 S=044f55e1 P=a0553c59 L_out=1976c27c R_out=00000000
+  R16 L_in=1976c27c R_in=00000000 K=f5fd0e95825b E=000000000000 XOR=f5fd0e95825b S=652ace4e P=1976c27c L_out=00000000 R_out=00000000
+IP^-1 pair 1: 0000000000000000 -> 0000000000000000
+IP^-1 pair 2: 0000000000000000 -> 0000000000000000
+IP^-1 pair 3: 0000000000000000 -> 0000000000000000
+IP^-1 pair 4: 0000000000000000 -> 0000000000000000
+
+ciphertext: 9489cf14faa93ac99489cf14faa93ac99489cf14faa93ac99489cf14faa93ac9
+decrypted : 0000000000000000000000000000000000000000000000000000000000000000
+encryption: PASS   decryption: PASS
+
+======================================================================
+TC-02  key id: K-ONES
+======================================================================
+master key: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+plaintext : ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+M-Seg1..8 : ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff ffffffff
+
+-- Key schedule --
+  K01 segs=(1,2) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K02 segs=(2,3) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K03 segs=(3,4) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K04 segs=(4,5) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K05 segs=(5,6) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K06 segs=(6,7) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K07 segs=(7,8) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K08 segs=(8,1) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K09 segs=(1,4) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K10 segs=(2,5) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K11 segs=(3,6) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K12 segs=(4,7) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K13 segs=(5,8) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K14 segs=(6,1) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K15 segs=(7,2) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+  K16 segs=(8,3) Ea=ffffffffffff Eb=ffffffffffff XOR=000000000000 S=efa72c4d roundkey=f5fd0e95825b
+
+-- Encryption --
+IP pair 1: ffffffffffffffff -> ffffffffffffffff
+IP pair 2: ffffffffffffffff -> ffffffffffffffff
+IP pair 3: ffffffffffffffff -> ffffffffffffffff
+IP pair 4: ffffffffffffffff -> ffffffffffffffff
+
+Pair 1: start L=ffffffff R=ffffffff
+  R01 L_in=ffffffff R_in=ffffffff K=f5fd0e95825b E=ffffffffffff XOR=0a02f16a7da4 S=40490c84 P=90018069 L_out=ffffffff R_out=6ffe7f96
+  R02 L_in=ffffffff R_in=6ffe7f96 K=f5fd0e95825b E=35fffc3ffcac XOR=c002f2aa7ef7 S=ff41dc20 P=f18dc61a L_out=6ffe7f96 R_out=0e7239e5
+  R03 L_in=6ffe7f96 R_in=0e7239e5 K=f5fd0e95825b E=85c3a41f3f0a XOR=703eaa8abd51 S=0dab250c P=884861fc L_out=0e7239e5 R_out=e7b61e6a
+  R04 L_in=0e7239e5 R_in=e7b61e6a K=f5fd0e95825b E=70fdac0fc355 XOR=8500a29a410e S=f906bf21 P=31e8fe8a L_out=e7b61e6a R_out=3f9ac76f
+  R05 L_in=e7b61e6a R_in=3f9ac76f K=f5fd0e95825b E=9ffcf560eb5e XOR=6a01fbf56905 S=909754bd P=aec41d2b L_out=3f9ac76f R_out=49720341
+  R06 L_in=3f9ac76f R_in=49720341 K=f5fd0e95825b E=a52ba4006a02 XOR=50d6aa95e859 S=684bcb60 P=917da640 L_out=49720341 R_out=aee7612f
+  R07 L_in=49720341 R_in=aee7612f K=f5fd0e95825b E=d5d70eb0295f XOR=202a0025ab04 S=21874778 P=8a747708 L_out=aee7612f R_out=c3067449
+  R08 L_in=aee7612f R_in=c3067449 K=f5fd0e95825b E=e0680c3a8253 XOR=159502af0008 S=76cde746 P=c137b3fa L_out=c3067449 R_out=6fd0d2d5
+  R09 L_in=c3067449 R_in=6fd0d2d5 K=f5fd0e95825b E=b5fea16a56aa XOR=4003afffd4f1 S=3f58383f P=7e0b4ef2 L_out=6fd0d2d5 R_out=bd0d3abb
+  R10 L_in=6fd0d2d5 R_in=bd0d3abb K=f5fd0e95825b E=dfa85a9f55f7 XOR=2a55540ad7ac S=fa58cf1e P=5fafa26a L_out=bd0d3abb R_out=307f70bf
+  R11 L_in=bd0d3abb R_in=307f70bf K=f5fd0e95825b E=9a03feba15fe XOR=6ffef02f97a5 S=595f761e P=ae6fd0ea L_out=307f70bf R_out=1362ea51
+  R12 L_in=307f70bf R_in=1362ea51 K=f5fd0e95825b E=8a6b057542a2 XOR=7f960be0c0f9 S=80bf6603 P=84e619cc L_out=1362ea51 R_out=b4996973
+  R13 L_in=1362ea51 R_in=b4996973 K=f5fd0e95825b E=da94f2b52ba7 XOR=2f69fc20a9fc S=26087285 P=60240af1 L_out=b4996973 R_out=7346e0a0
+  R14 L_in=b4996973 R_in=7346e0a0 K=f5fd0e95825b E=3a6a0d701500 XOR=cf9703e5975b S=b028a08e P=098202e7 L_out=7346e0a0 R_out=bd1b6b94
+  R15 L_in=7346e0a0 R_in=bd1b6b94 K=f5fd0e95825b E=5fa8f6b57ca9 XOR=aa55f820fef2 S=6ae57526 P=e00fb7ac L_out=bd1b6b94 R_out=9349570c
+  R16 L_in=bd1b6b94 R_in=9349570c K=f5fd0e95825b E=4a6a52aae859 XOR=bf975c3f6a02 S=70f41ac2 P=34339307 L_out=9349570c R_out=8928f893
+
+Pair 2: start L=ffffffff R=ffffffff
+  R01 L_in=ffffffff R_in=ffffffff K=f5fd0e95825b E=ffffffffffff XOR=0a02f16a7da4 S=40490c84 P=90018069 L_out=ffffffff R_out=6ffe7f96
+  R02 L_in=ffffffff R_in=6ffe7f96 K=f5fd0e95825b E=35fffc3ffcac XOR=c002f2aa7ef7 S=ff41dc20 P=f18dc61a L_out=6ffe7f96 R_out=0e7239e5
+  R03 L_in=6ffe7f96 R_in=0e7239e5 K=f5fd0e95825b E=85c3a41f3f0a XOR=703eaa8abd51 S=0dab250c P=884861fc L_out=0e7239e5 R_out=e7b61e6a
+  R04 L_in=0e7239e5 R_in=e7b61e6a K=f5fd0e95825b E=70fdac0fc355 XOR=8500a29a410e S=f906bf21 P=31e8fe8a L_out=e7b61e6a R_out=3f9ac76f
+  R05 L_in=e7b61e6a R_in=3f9ac76f K=f5fd0e95825b E=9ffcf560eb5e XOR=6a01fbf56905 S=909754bd P=aec41d2b L_out=3f9ac76f R_out=49720341
+  R06 L_in=3f9ac76f R_in=49720341 K=f5fd0e95825b E=a52ba4006a02 XOR=50d6aa95e859 S=684bcb60 P=917da640 L_out=49720341 R_out=aee7612f
+  R07 L_in=49720341 R_in=aee7612f K=f5fd0e95825b E=d5d70eb0295f XOR=202a0025ab04 S=21874778 P=8a747708 L_out=aee7612f R_out=c3067449
+  R08 L_in=aee7612f R_in=c3067449 K=f5fd0e95825b E=e0680c3a8253 XOR=159502af0008 S=76cde746 P=c137b3fa L_out=c3067449 R_out=6fd0d2d5
+  R09 L_in=c3067449 R_in=6fd0d2d5 K=f5fd0e95825b E=b5fea16a56aa XOR=4003afffd4f1 S=3f58383f P=7e0b4ef2 L_out=6fd0d2d5 R_out=bd0d3abb
+  R10 L_in=6fd0d2d5 R_in=bd0d3abb K=f5fd0e95825b E=dfa85a9f55f7 XOR=2a55540ad7ac S=fa58cf1e P=5fafa26a L_out=bd0d3abb R_out=307f70bf
+  R11 L_in=bd0d3abb R_in=307f70bf K=f5fd0e95825b E=9a03feba15fe XOR=6ffef02f97a5 S=595f761e P=ae6fd0ea L_out=307f70bf R_out=1362ea51
+  R12 L_in=307f70bf R_in=1362ea51 K=f5fd0e95825b E=8a6b057542a2 XOR=7f960be0c0f9 S=80bf6603 P=84e619cc L_out=1362ea51 R_out=b4996973
+  R13 L_in=1362ea51 R_in=b4996973 K=f5fd0e95825b E=da94f2b52ba7 XOR=2f69fc20a9fc S=26087285 P=60240af1 L_out=b4996973 R_out=7346e0a0
+  R14 L_in=b4996973 R_in=7346e0a0 K=f5fd0e95825b E=3a6a0d701500 XOR=cf9703e5975b S=b028a08e P=098202e7 L_out=7346e0a0 R_out=bd1b6b94
+  R15 L_in=7346e0a0 R_in=bd1b6b94 K=f5fd0e95825b E=5fa8f6b57ca9 XOR=aa55f820fef2 S=6ae57526 P=e00fb7ac L_out=bd1b6b94 R_out=9349570c
+  R16 L_in=bd1b6b94 R_in=9349570c K=f5fd0e95825b E=4a6a52aae859 XOR=bf975c3f6a02 S=70f41ac2 P=34339307 L_out=9349570c R_out=8928f893
+
+Pair 3: start L=ffffffff R=ffffffff
+  R01 L_in=ffffffff R_in=ffffffff K=f5fd0e95825b E=ffffffffffff XOR=0a02f16a7da4 S=40490c84 P=90018069 L_out=ffffffff R_out=6ffe7f96
+  R02 L_in=ffffffff R_in=6ffe7f96 K=f5fd0e95825b E=35fffc3ffcac XOR=c002f2aa7ef7 S=ff41dc20 P=f18dc61a L_out=6ffe7f96 R_out=0e7239e5
+  R03 L_in=6ffe7f96 R_in=0e7239e5 K=f5fd0e95825b E=85c3a41f3f0a XOR=703eaa8abd51 S=0dab250c P=884861fc L_out=0e7239e5 R_out=e7b61e6a
+  R04 L_in=0e7239e5 R_in=e7b61e6a K=f5fd0e95825b E=70fdac0fc355 XOR=8500a29a410e S=f906bf21 P=31e8fe8a L_out=e7b61e6a R_out=3f9ac76f
+  R05 L_in=e7b61e6a R_in=3f9ac76f K=f5fd0e95825b E=9ffcf560eb5e XOR=6a01fbf56905 S=909754bd P=aec41d2b L_out=3f9ac76f R_out=49720341
+  R06 L_in=3f9ac76f R_in=49720341 K=f5fd0e95825b E=a52ba4006a02 XOR=50d6aa95e859 S=684bcb60 P=917da640 L_out=49720341 R_out=aee7612f
+  R07 L_in=49720341 R_in=aee7612f K=f5fd0e95825b E=d5d70eb0295f XOR=202a0025ab04 S=21874778 P=8a747708 L_out=aee7612f R_out=c3067449
+  R08 L_in=aee7612f R_in=c3067449 K=f5fd0e95825b E=e0680c3a8253 XOR=159502af0008 S=76cde746 P=c137b3fa L_out=c3067449 R_out=6fd0d2d5
+  R09 L_in=c3067449 R_in=6fd0d2d5 K=f5fd0e95825b E=b5fea16a56aa XOR=4003afffd4f1 S=3f58383f P=7e0b4ef2 L_out=6fd0d2d5 R_out=bd0d3abb
+  R10 L_in=6fd0d2d5 R_in=bd0d3abb K=f5fd0e95825b E=dfa85a9f55f7 XOR=2a55540ad7ac S=fa58cf1e P=5fafa26a L_out=bd0d3abb R_out=307f70bf
+  R11 L_in=bd0d3abb R_in=307f70bf K=f5fd0e95825b E=9a03feba15fe XOR=6ffef02f97a5 S=595f761e P=ae6fd0ea L_out=307f70bf R_out=1362ea51
+  R12 L_in=307f70bf R_in=1362ea51 K=f5fd0e95825b E=8a6b057542a2 XOR=7f960be0c0f9 S=80bf6603 P=84e619cc L_out=1362ea51 R_out=b4996973
+  R13 L_in=1362ea51 R_in=b4996973 K=f5fd0e95825b E=da94f2b52ba7 XOR=2f69fc20a9fc S=26087285 P=60240af1 L_out=b4996973 R_out=7346e0a0
+  R14 L_in=b4996973 R_in=7346e0a0 K=f5fd0e95825b E=3a6a0d701500 XOR=cf9703e5975b S=b028a08e P=098202e7 L_out=7346e0a0 R_out=bd1b6b94
+  R15 L_in=7346e0a0 R_in=bd1b6b94 K=f5fd0e95825b E=5fa8f6b57ca9 XOR=aa55f820fef2 S=6ae57526 P=e00fb7ac L_out=bd1b6b94 R_out=9349570c
+  R16 L_in=bd1b6b94 R_in=9349570c K=f5fd0e95825b E=4a6a52aae859 XOR=bf975c3f6a02 S=70f41ac2 P=34339307 L_out=9349570c R_out=8928f893
+
+Pair 4: start L=ffffffff R=ffffffff
+  R01 L_in=ffffffff R_in=ffffffff K=f5fd0e95825b E=ffffffffffff XOR=0a02f16a7da4 S=40490c84 P=90018069 L_out=ffffffff R_out=6ffe7f96
+  R02 L_in=ffffffff R_in=6ffe7f96 K=f5fd0e95825b E=35fffc3ffcac XOR=c002f2aa7ef7 S=ff41dc20 P=f18dc61a L_out=6ffe7f96 R_out=0e7239e5
+  R03 L_in=6ffe7f96 R_in=0e7239e5 K=f5fd0e95825b E=85c3a41f3f0a XOR=703eaa8abd51 S=0dab250c P=884861fc L_out=0e7239e5 R_out=e7b61e6a
+  R04 L_in=0e7239e5 R_in=e7b61e6a K=f5fd0e95825b E=70fdac0fc355 XOR=8500a29a410e S=f906bf21 P=31e8fe8a L_out=e7b61e6a R_out=3f9ac76f
+  R05 L_in=e7b61e6a R_in=3f9ac76f K=f5fd0e95825b E=9ffcf560eb5e XOR=6a01fbf56905 S=909754bd P=aec41d2b L_out=3f9ac76f R_out=49720341
+  R06 L_in=3f9ac76f R_in=49720341 K=f5fd0e95825b E=a52ba4006a02 XOR=50d6aa95e859 S=684bcb60 P=917da640 L_out=49720341 R_out=aee7612f
+  R07 L_in=49720341 R_in=aee7612f K=f5fd0e95825b E=d5d70eb0295f XOR=202a0025ab04 S=21874778 P=8a747708 L_out=aee7612f R_out=c3067449
+  R08 L_in=aee7612f R_in=c3067449 K=f5fd0e95825b E=e0680c3a8253 XOR=159502af0008 S=76cde746 P=c137b3fa L_out=c3067449 R_out=6fd0d2d5
+  R09 L_in=c3067449 R_in=6fd0d2d5 K=f5fd0e95825b E=b5fea16a56aa XOR=4003afffd4f1 S=3f58383f P=7e0b4ef2 L_out=6fd0d2d5 R_out=bd0d3abb
+  R10 L_in=6fd0d2d5 R_in=bd0d3abb K=f5fd0e95825b E=dfa85a9f55f7 XOR=2a55540ad7ac S=fa58cf1e P=5fafa26a L_out=bd0d3abb R_out=307f70bf
+  R11 L_in=bd0d3abb R_in=307f70bf K=f5fd0e95825b E=9a03feba15fe XOR=6ffef02f97a5 S=595f761e P=ae6fd0ea L_out=307f70bf R_out=1362ea51
+  R12 L_in=307f70bf R_in=1362ea51 K=f5fd0e95825b E=8a6b057542a2 XOR=7f960be0c0f9 S=80bf6603 P=84e619cc L_out=1362ea51 R_out=b4996973
+  R13 L_in=1362ea51 R_in=b4996973 K=f5fd0e95825b E=da94f2b52ba7 XOR=2f69fc20a9fc S=26087285 P=60240af1 L_out=b4996973 R_out=7346e0a0
+  R14 L_in=b4996973 R_in=7346e0a0 K=f5fd0e95825b E=3a6a0d701500 XOR=cf9703e5975b S=b028a08e P=098202e7 L_out=7346e0a0 R_out=bd1b6b94
+  R15 L_in=7346e0a0 R_in=bd1b6b94 K=f5fd0e95825b E=5fa8f6b57ca9 XOR=aa55f820fef2 S=6ae57526 P=e00fb7ac L_out=bd1b6b94 R_out=9349570c
+  R16 L_in=bd1b6b94 R_in=9349570c K=f5fd0e95825b E=4a6a52aae859 XOR=bf975c3f6a02 S=70f41ac2 P=34339307 L_out=9349570c R_out=8928f893
+IP^-1 pair 1: 8928f8939349570c -> e9890a768d142cc5
+IP^-1 pair 2: 8928f8939349570c -> e9890a768d142cc5
+IP^-1 pair 3: 8928f8939349570c -> e9890a768d142cc5
+IP^-1 pair 4: 8928f8939349570c -> e9890a768d142cc5
+
+-- Decryption --
+IP pair 1: e9890a768d142cc5 -> 8928f8939349570c
+IP pair 2: e9890a768d142cc5 -> 8928f8939349570c
+IP pair 3: e9890a768d142cc5 -> 8928f8939349570c
+IP pair 4: e9890a768d142cc5 -> 8928f8939349570c
+
+Pair 1: start L=8928f893 R=9349570c
+  R01 L_in=8928f893 R_in=9349570c K=f5fd0e95825b E=4a6a52aae859 XOR=bf975c3f6a02 S=70f41ac2 P=34339307 L_out=9349570c R_out=bd1b6b94
+  R02 L_in=9349570c R_in=bd1b6b94 K=f5fd0e95825b E=5fa8f6b57ca9 XOR=aa55f820fef2 S=6ae57526 P=e00fb7ac L_out=bd1b6b94 R_out=7346e0a0
+  R03 L_in=bd1b6b94 R_in=7346e0a0 K=f5fd0e95825b E=3a6a0d701500 XOR=cf9703e5975b S=b028a08e P=098202e7 L_out=7346e0a0 R_out=b4996973
+  R04 L_in=7346e0a0 R_in=b4996973 K=f5fd0e95825b E=da94f2b52ba7 XOR=2f69fc20a9fc S=26087285 P=60240af1 L_out=b4996973 R_out=1362ea51
+  R05 L_in=b4996973 R_in=1362ea51 K=f5fd0e95825b E=8a6b057542a2 XOR=7f960be0c0f9 S=80bf6603 P=84e619cc L_out=1362ea51 R_out=307f70bf
+  R06 L_in=1362ea51 R_in=307f70bf K=f5fd0e95825b E=9a03feba15fe XOR=6ffef02f97a5 S=595f761e P=ae6fd0ea L_out=307f70bf R_out=bd0d3abb
+  R07 L_in=307f70bf R_in=bd0d3abb K=f5fd0e95825b E=dfa85a9f55f7 XOR=2a55540ad7ac S=fa58cf1e P=5fafa26a L_out=bd0d3abb R_out=6fd0d2d5
+  R08 L_in=bd0d3abb R_in=6fd0d2d5 K=f5fd0e95825b E=b5fea16a56aa XOR=4003afffd4f1 S=3f58383f P=7e0b4ef2 L_out=6fd0d2d5 R_out=c3067449
+  R09 L_in=6fd0d2d5 R_in=c3067449 K=f5fd0e95825b E=e0680c3a8253 XOR=159502af0008 S=76cde746 P=c137b3fa L_out=c3067449 R_out=aee7612f
+  R10 L_in=c3067449 R_in=aee7612f K=f5fd0e95825b E=d5d70eb0295f XOR=202a0025ab04 S=21874778 P=8a747708 L_out=aee7612f R_out=49720341
+  R11 L_in=aee7612f R_in=49720341 K=f5fd0e95825b E=a52ba4006a02 XOR=50d6aa95e859 S=684bcb60 P=917da640 L_out=49720341 R_out=3f9ac76f
+  R12 L_in=49720341 R_in=3f9ac76f K=f5fd0e95825b E=9ffcf560eb5e XOR=6a01fbf56905 S=909754bd P=aec41d2b L_out=3f9ac76f R_out=e7b61e6a
+  R13 L_in=3f9ac76f R_in=e7b61e6a K=f5fd0e95825b E=70fdac0fc355 XOR=8500a29a410e S=f906bf21 P=31e8fe8a L_out=e7b61e6a R_out=0e7239e5
+  R14 L_in=e7b61e6a R_in=0e7239e5 K=f5fd0e95825b E=85c3a41f3f0a XOR=703eaa8abd51 S=0dab250c P=884861fc L_out=0e7239e5 R_out=6ffe7f96
+  R15 L_in=0e7239e5 R_in=6ffe7f96 K=f5fd0e95825b E=35fffc3ffcac XOR=c002f2aa7ef7 S=ff41dc20 P=f18dc61a L_out=6ffe7f96 R_out=ffffffff
+  R16 L_in=6ffe7f96 R_in=ffffffff K=f5fd0e95825b E=ffffffffffff XOR=0a02f16a7da4 S=40490c84 P=90018069 L_out=ffffffff R_out=ffffffff
+
+Pair 2: start L=8928f893 R=9349570c
+  R01 L_in=8928f893 R_in=9349570c K=f5fd0e95825b E=4a6a52aae859 XOR=bf975c3f6a02 S=70f41ac2 P=34339307 L_out=9349570c R_out=bd1b6b94
+  R02 L_in=9349570c R_in=bd1b6b94 K=f5fd0e95825b E=5fa8f6b57ca9 XOR=aa55f820fef2 S=6ae57526 P=e00fb7ac L_out=bd1b6b94 R_out=7346e0a0
+  R03 L_in=bd1b6b94 R_in=7346e0a0 K=f5fd0e95825b E=3a6a0d701500 XOR=cf9703e5975b S=b028a08e P=098202e7 L_out=7346e0a0 R_out=b4996973
+  R04 L_in=7346e0a0 R_in=b4996973 K=f5fd0e95825b E=da94f2b52ba7 XOR=2f69fc20a9fc S=26087285 P=60240af1 L_out=b4996973 R_out=1362ea51
+  R05 L_in=b4996973 R_in=1362ea51 K=f5fd0e95825b E=8a6b057542a2 XOR=7f960be0c0f9 S=80bf6603 P=84e619cc L_out=1362ea51 R_out=307f70bf
+  R06 L_in=1362ea51 R_in=307f70bf K=f5fd0e95825b E=9a03feba15fe XOR=6ffef02f97a5 S=595f761e P=ae6fd0ea L_out=307f70bf R_out=bd0d3abb
+  R07 L_in=307f70bf R_in=bd0d3abb K=f5fd0e95825b E=dfa85a9f55f7 XOR=2a55540ad7ac S=fa58cf1e P=5fafa26a L_out=bd0d3abb R_out=6fd0d2d5
+  R08 L_in=bd0d3abb R_in=6fd0d2d5 K=f5fd0e95825b E=b5fea16a56aa XOR=4003afffd4f1 S=3f58383f P=7e0b4ef2 L_out=6fd0d2d5 R_out=c3067449
+  R09 L_in=6fd0d2d5 R_in=c3067449 K=f5fd0e95825b E=e0680c3a8253 XOR=159502af0008 S=76cde746 P=c137b3fa L_out=c3067449 R_out=aee7612f
+  R10 L_in=c3067449 R_in=aee7612f K=f5fd0e95825b E=d5d70eb0295f XOR=202a0025ab04 S=21874778 P=8a747708 L_out=aee7612f R_out=49720341
+  R11 L_in=aee7612f R_in=49720341 K=f5fd0e95825b E=a52ba4006a02 XOR=50d6aa95e859 S=684bcb60 P=917da640 L_out=49720341 R_out=3f9ac76f
+  R12 L_in=49720341 R_in=3f9ac76f K=f5fd0e95825b E=9ffcf560eb5e XOR=6a01fbf56905 S=909754bd P=aec41d2b L_out=3f9ac76f R_out=e7b61e6a
+  R13 L_in=3f9ac76f R_in=e7b61e6a K=f5fd0e95825b E=70fdac0fc355 XOR=8500a29a410e S=f906bf21 P=31e8fe8a L_out=e7b61e6a R_out=0e7239e5
+  R14 L_in=e7b61e6a R_in=0e7239e5 K=f5fd0e95825b E=85c3a41f3f0a XOR=703eaa8abd51 S=0dab250c P=884861fc L_out=0e7239e5 R_out=6ffe7f96
+  R15 L_in=0e7239e5 R_in=6ffe7f96 K=f5fd0e95825b E=35fffc3ffcac XOR=c002f2aa7ef7 S=ff41dc20 P=f18dc61a L_out=6ffe7f96 R_out=ffffffff
+  R16 L_in=6ffe7f96 R_in=ffffffff K=f5fd0e95825b E=ffffffffffff XOR=0a02f16a7da4 S=40490c84 P=90018069 L_out=ffffffff R_out=ffffffff
+
+Pair 3: start L=8928f893 R=9349570c
+  R01 L_in=8928f893 R_in=9349570c K=f5fd0e95825b E=4a6a52aae859 XOR=bf975c3f6a02 S=70f41ac2 P=34339307 L_out=9349570c R_out=bd1b6b94
+  R02 L_in=9349570c R_in=bd1b6b94 K=f5fd0e95825b E=5fa8f6b57ca9 XOR=aa55f820fef2 S=6ae57526 P=e00fb7ac L_out=bd1b6b94 R_out=7346e0a0
+  R03 L_in=bd1b6b94 R_in=7346e0a0 K=f5fd0e95825b E=3a6a0d701500 XOR=cf9703e5975b S=b028a08e P=098202e7 L_out=7346e0a0 R_out=b4996973
+  R04 L_in=7346e0a0 R_in=b4996973 K=f5fd0e95825b E=da94f2b52ba7 XOR=2f69fc20a9fc S=26087285 P=60240af1 L_out=b4996973 R_out=1362ea51
+  R05 L_in=b4996973 R_in=1362ea51 K=f5fd0e95825b E=8a6b057542a2 XOR=7f960be0c0f9 S=80bf6603 P=84e619cc L_out=1362ea51 R_out=307f70bf
+  R06 L_in=1362ea51 R_in=307f70bf K=f5fd0e95825b E=9a03feba15fe XOR=6ffef02f97a5 S=595f761e P=ae6fd0ea L_out=307f70bf R_out=bd0d3abb
+  R07 L_in=307f70bf R_in=bd0d3abb K=f5fd0e95825b E=dfa85a9f55f7 XOR=2a55540ad7ac S=fa58cf1e P=5fafa26a L_out=bd0d3abb R_out=6fd0d2d5
+  R08 L_in=bd0d3abb R_in=6fd0d2d5 K=f5fd0e95825b E=b5fea16a56aa XOR=4003afffd4f1 S=3f58383f P=7e0b4ef2 L_out=6fd0d2d5 R_out=c3067449
+  R09 L_in=6fd0d2d5 R_in=c3067449 K=f5fd0e95825b E=e0680c3a8253 XOR=159502af0008 S=76cde746 P=c137b3fa L_out=c3067449 R_out=aee7612f
+  R10 L_in=c3067449 R_in=aee7612f K=f5fd0e95825b E=d5d70eb0295f XOR=202a0025ab04 S=21874778 P=8a747708 L_out=aee7612f R_out=49720341
+  R11 L_in=aee7612f R_in=49720341 K=f5fd0e95825b E=a52ba4006a02 XOR=50d6aa95e859 S=684bcb60 P=917da640 L_out=49720341 R_out=3f9ac76f
+  R12 L_in=49720341 R_in=3f9ac76f K=f5fd0e95825b E=9ffcf560eb5e XOR=6a01fbf56905 S=909754bd P=aec41d2b L_out=3f9ac76f R_out=e7b61e6a
+  R13 L_in=3f9ac76f R_in=e7b61e6a K=f5fd0e95825b E=70fdac0fc355 XOR=8500a29a410e S=f906bf21 P=31e8fe8a L_out=e7b61e6a R_out=0e7239e5
+  R14 L_in=e7b61e6a R_in=0e7239e5 K=f5fd0e95825b E=85c3a41f3f0a XOR=703eaa8abd51 S=0dab250c P=884861fc L_out=0e7239e5 R_out=6ffe7f96
+  R15 L_in=0e7239e5 R_in=6ffe7f96 K=f5fd0e95825b E=35fffc3ffcac XOR=c002f2aa7ef7 S=ff41dc20 P=f18dc61a L_out=6ffe7f96 R_out=ffffffff
+  R16 L_in=6ffe7f96 R_in=ffffffff K=f5fd0e95825b E=ffffffffffff XOR=0a02f16a7da4 S=40490c84 P=90018069 L_out=ffffffff R_out=ffffffff
+
+Pair 4: start L=8928f893 R=9349570c
+  R01 L_in=8928f893 R_in=9349570c K=f5fd0e95825b E=4a6a52aae859 XOR=bf975c3f6a02 S=70f41ac2 P=34339307 L_out=9349570c R_out=bd1b6b94
+  R02 L_in=9349570c R_in=bd1b6b94 K=f5fd0e95825b E=5fa8f6b57ca9 XOR=aa55f820fef2 S=6ae57526 P=e00fb7ac L_out=bd1b6b94 R_out=7346e0a0
+  R03 L_in=bd1b6b94 R_in=7346e0a0 K=f5fd0e95825b E=3a6a0d701500 XOR=cf9703e5975b S=b028a08e P=098202e7 L_out=7346e0a0 R_out=b4996973
+  R04 L_in=7346e0a0 R_in=b4996973 K=f5fd0e95825b E=da94f2b52ba7 XOR=2f69fc20a9fc S=26087285 P=60240af1 L_out=b4996973 R_out=1362ea51
+  R05 L_in=b4996973 R_in=1362ea51 K=f5fd0e95825b E=8a6b057542a2 XOR=7f960be0c0f9 S=80bf6603 P=84e619cc L_out=1362ea51 R_out=307f70bf
+  R06 L_in=1362ea51 R_in=307f70bf K=f5fd0e95825b E=9a03feba15fe XOR=6ffef02f97a5 S=595f761e P=ae6fd0ea L_out=307f70bf R_out=bd0d3abb
+  R07 L_in=307f70bf R_in=bd0d3abb K=f5fd0e95825b E=dfa85a9f55f7 XOR=2a55540ad7ac S=fa58cf1e P=5fafa26a L_out=bd0d3abb R_out=6fd0d2d5
+  R08 L_in=bd0d3abb R_in=6fd0d2d5 K=f5fd0e95825b E=b5fea16a56aa XOR=4003afffd4f1 S=3f58383f P=7e0b4ef2 L_out=6fd0d2d5 R_out=c3067449
+  R09 L_in=6fd0d2d5 R_in=c3067449 K=f5fd0e95825b E=e0680c3a8253 XOR=159502af0008 S=76cde746 P=c137b3fa L_out=c3067449 R_out=aee7612f
+  R10 L_in=c3067449 R_in=aee7612f K=f5fd0e95825b E=d5d70eb0295f XOR=202a0025ab04 S=21874778 P=8a747708 L_out=aee7612f R_out=49720341
+  R11 L_in=aee7612f R_in=49720341 K=f5fd0e95825b E=a52ba4006a02 XOR=50d6aa95e859 S=684bcb60 P=917da640 L_out=49720341 R_out=3f9ac76f
+  R12 L_in=49720341 R_in=3f9ac76f K=f5fd0e95825b E=9ffcf560eb5e XOR=6a01fbf56905 S=909754bd P=aec41d2b L_out=3f9ac76f R_out=e7b61e6a
+  R13 L_in=3f9ac76f R_in=e7b61e6a K=f5fd0e95825b E=70fdac0fc355 XOR=8500a29a410e S=f906bf21 P=31e8fe8a L_out=e7b61e6a R_out=0e7239e5
+  R14 L_in=e7b61e6a R_in=0e7239e5 K=f5fd0e95825b E=85c3a41f3f0a XOR=703eaa8abd51 S=0dab250c P=884861fc L_out=0e7239e5 R_out=6ffe7f96
+  R15 L_in=0e7239e5 R_in=6ffe7f96 K=f5fd0e95825b E=35fffc3ffcac XOR=c002f2aa7ef7 S=ff41dc20 P=f18dc61a L_out=6ffe7f96 R_out=ffffffff
+  R16 L_in=6ffe7f96 R_in=ffffffff K=f5fd0e95825b E=ffffffffffff XOR=0a02f16a7da4 S=40490c84 P=90018069 L_out=ffffffff R_out=ffffffff
+IP^-1 pair 1: ffffffffffffffff -> ffffffffffffffff
+IP^-1 pair 2: ffffffffffffffff -> ffffffffffffffff
+IP^-1 pair 3: ffffffffffffffff -> ffffffffffffffff
+IP^-1 pair 4: ffffffffffffffff -> ffffffffffffffff
+
+ciphertext: e9890a768d142cc5e9890a768d142cc5e9890a768d142cc5e9890a768d142cc5
+decrypted : ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+encryption: PASS   decryption: PASS
+
+======================================================================
+TC-03  key id: K-INC
+======================================================================
+master key: 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+plaintext : 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+M-Seg1..8 : 00010203 04050607 08090a0b 0c0d0e0f 10111213 14151617 18191a1b 1c1d1e1f
+
+-- Key schedule --
+  K01 segs=(1,2) Ea=800002804006 Eb=80800a80c00e XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K02 segs=(2,3) Ea=80800a80c00e Eb=850052854056 XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K03 segs=(3,4) Ea=850052854056 Eb=85805a85c05e XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K04 segs=(4,5) Ea=85805a85c05e Eb=8a00a28a40a6 XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K05 segs=(5,6) Ea=8a00a28a40a6 Eb=8a80aa8ac0ae XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K06 segs=(6,7) Ea=8a80aa8ac0ae Eb=8f00f28f40f6 XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K07 segs=(7,8) Ea=8f00f28f40f6 Eb=8f80fa8fc0fe XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K08 segs=(8,1) Ea=8f80fa8fc0fe Eb=800002804006 XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K09 segs=(1,4) Ea=800002804006 Eb=85805a85c05e XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K10 segs=(2,5) Ea=80800a80c00e Eb=8a00a28a40a6 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K11 segs=(3,6) Ea=850052854056 Eb=8a80aa8ac0ae XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K12 segs=(4,7) Ea=85805a85c05e Eb=8f00f28f40f6 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K13 segs=(5,8) Ea=8a00a28a40a6 Eb=8f80fa8fc0fe XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K14 segs=(6,1) Ea=8a80aa8ac0ae Eb=800002804006 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K15 segs=(7,2) Ea=8f00f28f40f6 Eb=80800a80c00e XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K16 segs=(8,3) Ea=8f80fa8fc0fe Eb=850052854056 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+
+-- Encryption --
+IP pair 1: 0001020304050607 -> 0000f0aa000000cc
+IP pair 2: 08090a0b0c0d0e0f -> 0000f0aa0000ffcc
+IP pair 3: 1011121314151617 -> 00fff0aa000000cc
+IP pair 4: 18191a1b1c1d1e1f -> 00fff0aa0000ffcc
+
+Pair 1: start L=0000f0aa R=000000cc
+  R01 L_in=0000f0aa R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=824bc10b
+  R02 L_in=000000cc R_in=824bc10b K=8596f7f5d6aa E=c04257e02857 XOR=45d4a015fefd S=abda2826 P=54cb47e0 L_out=824bc10b R_out=54cb472c
+  R03 L_in=824bc10b R_in=54cb472c K=70d500152a0d E=2a9656a0e958 XOR=5a4356b5c355 S=c7652516 P=c283f0bc L_out=54cb472c R_out=40c831b7
+  R04 L_in=54cb472c R_in=40c831b7 K=ff2babda285f E=a016501a3dae XOR=5f3dfbc015f1 S=b637facf P=fdf61ab7 L_out=40c831b7 R_out=a93d5d9b
+  R05 L_in=40c831b7 R_in=a93d5d9b K=70d500152a0d E=d529faafbcf7 XOR=a5fcfaba96fa S=45f289f3 P=1753ed15 L_out=a93d5d9b R_out=579bdca2
+  R06 L_in=a93d5d9b R_in=579bdca2 K=8596f7f5d6aa E=2afcf7ef9504 XOR=af6a001a43ae S=96871fd2 P=f2f2311b L_out=579bdca2 R_out=5bcf6c80
+  R07 L_in=579bdca2 R_in=5bcf6c80 K=70d500152a0d E=2f7e5eb59400 XOR=5fab5ea0be0d S=b38fac07 P=d1c25bea L_out=5bcf6c80 R_out=86598748
+  R08 L_in=5bcf6c80 R_in=86598748 K=ff2babda285f E=40c2f3c0ea51 XOR=bfe9581ac20e S=7fdb1cf1 P=f659cf5b L_out=86598748 R_out=ad96a3db
+  R09 L_in=86598748 R_in=ad96a3db K=8596f7f5d6aa E=d5bcad507ef7 XOR=502a5aa5a85d S=616c1769 P=2831fe4c L_out=ad96a3db R_out=ae687904
+  R10 L_in=ad96a3db R_in=ae687904 K=a540596055f2 E=55c3503f2809 XOR=f083095f7dfb S=56f6a7f5 P=4771bdbf L_out=ae687904 R_out=eae71e64
+  R11 L_in=ae687904 R_in=eae71e64 K=ff2babda285f E=75570e8fc309 XOR=8a7ca555eb56 S=1110fbae P=3d2664a3 L_out=eae71e64 R_out=934e1da7
+  R12 L_in=eae71e64 R_in=934e1da7 K=a540596055f2 E=ca6a5c0fbd0f XOR=6f2a056fe8fd S=588b96b6 P=a36a856b L_out=934e1da7 R_out=498d9b0f
+  R13 L_in=934e1da7 R_in=498d9b0f K=8596f7f5d6aa E=a53c5bcf685e XOR=20aaac3abef4 S=2bf7652a P=cc4f778c L_out=498d9b0f R_out=5f016a2b
+  R14 L_in=498d9b0f R_in=5f016a2b K=a540596055f2 E=afe802b54156 XOR=0aa85bd514a4 S=441a06c4 P=04708079 L_out=5f016a2b R_out=4dfd1b76
+  R15 L_in=5f016a2b R_in=4dfd1b76 K=ff2babda285f E=25bffa8f6bac XOR=da94515543f3 S=7324f3ac P=6924f6a7 L_out=4dfd1b76 R_out=36259c8c
+  R16 L_in=4dfd1b76 R_in=36259c8c K=a540596055f2 E=1ac10bcf9458 XOR=bf8152afc1aa S=7902ebec P=197ce6a3 L_out=36259c8c R_out=5481fdd5
+
+Pair 2: start L=0000f0aa R=0000ffcc
+  R01 L_in=0000f0aa R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=903bc5c3
+  R02 L_in=0000ffcc R_in=903bc5c3 K=8596f7f5d6aa E=ca01f7e0be07 XOR=4f97001568ad S=60272448 P=8850928c L_out=903bc5c3 R_out=88506d40
+  R03 L_in=903bc5c3 R_in=88506d40 K=70d500152a0d E=4502a035aa01 XOR=35d7a020800c S=db8a794b P=78dee9c2 L_out=88506d40 R_out=e8e52c01
+  R04 L_in=88506d40 R_in=e8e52c01 K=ff2babda285f E=f5170a958003 XOR=0a3ca14fa85c S=48130d6c P=9c58a428 L_out=e8e52c01 R_out=1408c968
+  R05 L_in=e8e52c01 R_in=1408c968 K=70d500152a0d E=0a8051652b50 XOR=7a555170015d S=7a54ecb9 P=5f0d9e8b L_out=1408c968 R_out=b7e8b28a
+  R06 L_in=1408c968 R_in=b7e8b28a K=8596f7f5d6aa E=5aff515a5455 XOR=df69a6af82ff S=e690e19b P=4f86ab91 L_out=b7e8b28a R_out=5b8e62f9
+  R07 L_in=b7e8b28a R_in=5b8e62f9 K=70d500152a0d E=af7c5c3057f2 XOR=dfa95c257dff S=e3d44efb P=5eb7df09 L_out=5b8e62f9 R_out=e95f6d83
+  R08 L_in=5b8e62f9 R_in=e95f6d83 K=ff2babda285f E=f52afeb5bc07 XOR=0a01556f9458 S=400296e5 P=21708c29 L_out=e95f6d83 R_out=7afeeed0
+  R09 L_in=e95f6d83 R_in=7afeeed0 K=8596f7f5d6aa E=3f57fd75d6a0 XOR=bac10a80000a S=bd964c4f P=1cde5b3a L_out=7afeeed0 R_out=f58136b9
+  R10 L_in=7afeeed0 R_in=f58136b9 K=a540596055f2 E=fabc029ad5f3 XOR=5ffc5bfa8001 S=b94ae241 P=01fd4ac2 L_out=f58136b9 R_out=7b03a412
+  R11 L_in=f58136b9 R_in=7b03a412 K=ff2babda285f E=3f6807d080a4 XOR=c043ac0aa8fb S=f857c8b5 P=97cd9e23 L_out=7b03a412 R_out=624ca89a
+  R12 L_in=7b03a412 R_in=624ca89a K=a540596055f2 E=3042595514f4 XOR=950200354106 S=8967d324 P=a1ed7424 L_out=624ca89a R_out=daeed036
+  R13 L_in=624ca89a R_in=daeed036 K=8596f7f5d6aa E=6f575d6a01ad XOR=eac1aa9fd707 S=adeb7868 P=b8dd47d4 L_out=daeed036 R_out=da91ef4e
+  R14 L_in=daeed036 R_in=da91ef4e K=a540596055f2 E=6f54a3f5ea5d XOR=ca14fa95bfaf S=cd82cb2d P=19eced30 L_out=da91ef4e R_out=c3023d06
+  R15 L_in=da91ef4e R_in=c3023d06 K=ff2babda285f E=6068041fa80d XOR=9f43afc58052 S=2c586ed9 P=1e3d0ad9 L_out=c3023d06 R_out=c4ace597
+  R16 L_in=c3023d06 R_in=c4ace597 K=a540596055f2 E=e0955970bcaf XOR=45d50010e95d S=abc748d9 P=dadd5b01 L_out=c4ace597 R_out=19df6607
+
+Pair 3: start L=00fff0aa R=000000cc
+  R01 L_in=00fff0aa R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=82b4c10b
+  R02 L_in=000000cc R_in=82b4c10b K=8596f7f5d6aa E=c055a9602857 XOR=45c35e95fefd S=a56fc826 P=91c75674 L_out=82b4c10b R_out=91c756b8
+  R03 L_in=82b4c10b R_in=91c756b8 K=70d500152a0d E=4a3e0eaad5f1 XOR=3aeb0ebffffc S=813addc5 P=35d4686d L_out=91c756b8 R_out=b760a966
+  R04 L_in=91c756b8 R_in=b760a966 K=ff2babda285f E=5aeb01552b0d XOR=a5c0aa8f0352 S=450b8719 P=8b60e858 L_out=b760a966 R_out=1aa7bee0
+  R05 L_in=b760a966 R_in=1aa7bee0 K=70d500152a0d E=0f550fdfd700 XOR=7f800fcafd0d S=89a39a67 P=b1fa4d24 L_out=1aa7bee0 R_out=069ae442
+  R06 L_in=1aa7bee0 R_in=069ae442 K=8596f7f5d6aa E=00d4f5708204 XOR=8542028554ae S=f26dbdc2 P=f193b2cf L_out=069ae442 R_out=eb340c2f
+  R07 L_in=069ae442 R_in=eb340c2f K=70d500152a0d E=f569a805815f XOR=85bca810ab52 S=f91c42a9 P=0cacde43 L_out=eb340c2f R_out=0a363a01
+  R08 L_in=eb340c2f R_in=0a363a01 K=ff2babda285f E=8541ac1f4002 XOR=7a6a07c5685d S=7b856469 P=c81cdf8a L_out=0a363a01 R_out=2328d3a5
+  R09 L_in=0a363a01 R_in=2328d3a5 K=8596f7f5d6aa E=9069516a7d0a XOR=15ffa69faba0 S=75707de7 P=3417eebf L_out=2328d3a5 R_out=3e21d4be
+  R10 L_in=2328d3a5 R_in=3e21d4be K=a540596055f2 E=1fc103ea95fc XOR=ba815a8ac00e S=ba0c2c41 P=50981aca L_out=3e21d4be R_out=73b0c96f
+  R11 L_in=3e21d4be R_in=73b0c96f K=ff2babda285f E=ba7da1652b5e XOR=45560abf0301 S=a1b6d781 P=25e47b0d L_out=73b0c96f R_out=1bc5afb3
+  R12 L_in=73b0c96f R_in=1bc5afb3 K=a540596055f2 E=8f7e0bd5fda6 XOR=2a3e52b5a854 S=f8b22763 P=04faaf8e L_out=1bc5afb3 R_out=774a66e1
+  R13 L_in=1bc5afb3 R_in=774a66e1 K=8596f7f5d6aa E=baea5430d702 XOR=3f7ca3c501a8 S=1c1f60e9 P=8c5c1cd3 L_out=774a66e1 R_out=9799b360
+  R14 L_in=774a66e1 R_in=9799b360 K=a540596055f2 E=4afcf3da6b01 XOR=efbcaaba3ef3 S=051b832c P=8d606470 L_out=9799b360 R_out=fa2a0291
+  R15 L_in=9799b360 R_in=fa2a0291 K=ff2babda285f E=ff41540054a3 XOR=006affda7cfc S=ee9e5c55 P=76dc9b78 L_out=fa2a0291 R_out=e1452818
+  R16 L_in=fa2a0291 R_in=e1452818 K=a540596055f2 E=702a0a9500f1 XOR=d56a53f55503 S=3d675d9f P=ba4f7a3f L_out=e1452818 R_out=406578ae
+
+Pair 4: start L=00fff0aa R=0000ffcc
+  R01 L_in=00fff0aa R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=90c4c5c3
+  R02 L_in=0000ffcc R_in=90c4c5c3 K=8596f7f5d6aa E=ca160960be07 XOR=4f80fe9568ad S=6974c448 P=0d1dd20c L_out=90c4c5c3 R_out=0d1d2dc0
+  R03 L_in=90c4c5c3 R_in=0d1d2dc0 K=70d500152a0d E=05a8fa95be00 XOR=757dfa80940d S=3a324737 P=466e2e2e L_out=0d1d2dc0 R_out=d6aaebed
+  R04 L_in=0d1d2dc0 R_in=d6aaebed K=ff2babda285f E=ead555757f5b XOR=15fefeaf5704 S=7554e168 P=0d15f692 L_out=d6aaebed R_out=0008db52
+  R05 L_in=d6aaebed R_in=0008db52 K=70d500152a0d E=0000516f6aa4 XOR=70d5517a40a9 S=08549fb4 P=37293429 L_out=0008db52 R_out=e183dfc4
+  R06 L_in=0008db52 R_in=e183dfc4 K=8596f7f5d6aa E=703c07effe09 XOR=f5aaf01a28a3 S=609f1e41 P=b4709b48 L_out=e183dfc4 R_out=b478401a
+  R07 L_in=e183dfc4 R_in=b478401a K=70d500152a0d E=5a83f02000f5 XOR=2a56f0352af8 S=fabfdd4f P=fddebb6e L_out=b478401a R_out=1c5d64aa
+  R08 L_in=b478401a R_in=1c5d64aa K=ff2babda285f E=0f82fab09554 XOR=f0a9516abd0b S=5bd40563 P=441bfd0a L_out=1c5d64aa R_out=f063bd10
+  R09 L_in=1c5d64aa R_in=f063bd10 K=8596f7f5d6aa E=7a0307dfa8a1 XOR=ff95f02a7e0b S=d0efac03 P=91c399ce L_out=f063bd10 R_out=8d9efd64
+  R10 L_in=f063bd10 R_in=8d9efd64 K=a540596055f2 E=45bcfd7fab09 XOR=e0fca41ffefb S=3e19cd25 P=d50c2e7a L_out=8d9efd64 R_out=256f936a
+  R11 L_in=8d9efd64 R_in=256f936a K=ff2babda285f E=10ab5fca6b54 XOR=ef80f410430b S=09734a83 P=946f4805 L_out=256f936a R_out=19f1b561
+  R12 L_in=256f936a R_in=19f1b561 K=a540596055f2 E=8f3fa3daab02 XOR=2a7ffabafef0 S=f1c28a20 P=11e1c702 L_out=19f1b561 R_out=348e5468
+  R13 L_in=19f1b561 R_in=348e5468 K=8596f7f5d6aa E=1a945c2a8350 XOR=9f02abdf55fa S=253191c3 P=a5126a15 L_out=348e5468 R_out=bce3df74
+  R14 L_in=348e5468 R_in=bce3df74 K=a540596055f2 E=5f9707efeba9 XOR=fad75e8fbe5b S=04ff80ee P=8d531575 L_out=bce3df74 R_out=b9dd411d
+  R15 L_in=bce3df74 R_in=b9dd411d K=ff2babda285f E=df3efaa028fb XOR=2015517a00a4 S=235499b4 P=77017621 L_out=b9dd411d R_out=cbe2a955
+  R16 L_in=b9dd411d R_in=cbe2a955 K=a540596055f2 E=e57f05552aab XOR=403f5c357f59 S=3d24de30 P=332c561e L_out=cbe2a955 R_out=8af11703
+IP^-1 pair 1: 5481fdd536259c8c -> 3580ef0ecda4451f
+IP^-1 pair 2: 19df6607c4ace597 -> 5b17bf70522c9cba
+IP^-1 pair 3: 406578aee1452818 -> b001310f069df481
+IP^-1 pair 4: 8af11703cbe2a955 -> 9fe506c81638b2f8
+
+-- Decryption --
+IP pair 1: 3580ef0ecda4451f -> 5481fdd536259c8c
+IP pair 2: 5b17bf70522c9cba -> 19df6607c4ace597
+IP pair 3: b001310f069df481 -> 406578aee1452818
+IP pair 4: 9fe506c81638b2f8 -> 8af11703cbe2a955
+
+Pair 1: start L=5481fdd5 R=36259c8c
+  R01 L_in=5481fdd5 R_in=36259c8c K=a540596055f2 E=1ac10bcf9458 XOR=bf8152afc1aa S=7902ebec P=197ce6a3 L_out=36259c8c R_out=4dfd1b76
+  R02 L_in=36259c8c R_in=4dfd1b76 K=ff2babda285f E=25bffa8f6bac XOR=da94515543f3 S=7324f3ac P=6924f6a7 L_out=4dfd1b76 R_out=5f016a2b
+  R03 L_in=4dfd1b76 R_in=5f016a2b K=a540596055f2 E=afe802b54156 XOR=0aa85bd514a4 S=441a06c4 P=04708079 L_out=5f016a2b R_out=498d9b0f
+  R04 L_in=5f016a2b R_in=498d9b0f K=8596f7f5d6aa E=a53c5bcf685e XOR=20aaac3abef4 S=2bf7652a P=cc4f778c L_out=498d9b0f R_out=934e1da7
+  R05 L_in=498d9b0f R_in=934e1da7 K=a540596055f2 E=ca6a5c0fbd0f XOR=6f2a056fe8fd S=588b96b6 P=a36a856b L_out=934e1da7 R_out=eae71e64
+  R06 L_in=934e1da7 R_in=eae71e64 K=ff2babda285f E=75570e8fc309 XOR=8a7ca555eb56 S=1110fbae P=3d2664a3 L_out=eae71e64 R_out=ae687904
+  R07 L_in=eae71e64 R_in=ae687904 K=a540596055f2 E=55c3503f2809 XOR=f083095f7dfb S=56f6a7f5 P=4771bdbf L_out=ae687904 R_out=ad96a3db
+  R08 L_in=ae687904 R_in=ad96a3db K=8596f7f5d6aa E=d5bcad507ef7 XOR=502a5aa5a85d S=616c1769 P=2831fe4c L_out=ad96a3db R_out=86598748
+  R09 L_in=ad96a3db R_in=86598748 K=ff2babda285f E=40c2f3c0ea51 XOR=bfe9581ac20e S=7fdb1cf1 P=f659cf5b L_out=86598748 R_out=5bcf6c80
+  R10 L_in=86598748 R_in=5bcf6c80 K=70d500152a0d E=2f7e5eb59400 XOR=5fab5ea0be0d S=b38fac07 P=d1c25bea L_out=5bcf6c80 R_out=579bdca2
+  R11 L_in=5bcf6c80 R_in=579bdca2 K=8596f7f5d6aa E=2afcf7ef9504 XOR=af6a001a43ae S=96871fd2 P=f2f2311b L_out=579bdca2 R_out=a93d5d9b
+  R12 L_in=579bdca2 R_in=a93d5d9b K=70d500152a0d E=d529faafbcf7 XOR=a5fcfaba96fa S=45f289f3 P=1753ed15 L_out=a93d5d9b R_out=40c831b7
+  R13 L_in=a93d5d9b R_in=40c831b7 K=ff2babda285f E=a016501a3dae XOR=5f3dfbc015f1 S=b637facf P=fdf61ab7 L_out=40c831b7 R_out=54cb472c
+  R14 L_in=40c831b7 R_in=54cb472c K=70d500152a0d E=2a9656a0e958 XOR=5a4356b5c355 S=c7652516 P=c283f0bc L_out=54cb472c R_out=824bc10b
+  R15 L_in=54cb472c R_in=824bc10b K=8596f7f5d6aa E=c04257e02857 XOR=45d4a015fefd S=abda2826 P=54cb47e0 L_out=824bc10b R_out=000000cc
+  R16 L_in=824bc10b R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=0000f0aa
+
+Pair 2: start L=19df6607 R=c4ace597
+  R01 L_in=19df6607 R_in=c4ace597 K=a540596055f2 E=e0955970bcaf XOR=45d50010e95d S=abc748d9 P=dadd5b01 L_out=c4ace597 R_out=c3023d06
+  R02 L_in=c4ace597 R_in=c3023d06 K=ff2babda285f E=6068041fa80d XOR=9f43afc58052 S=2c586ed9 P=1e3d0ad9 L_out=c3023d06 R_out=da91ef4e
+  R03 L_in=c3023d06 R_in=da91ef4e K=a540596055f2 E=6f54a3f5ea5d XOR=ca14fa95bfaf S=cd82cb2d P=19eced30 L_out=da91ef4e R_out=daeed036
+  R04 L_in=da91ef4e R_in=daeed036 K=8596f7f5d6aa E=6f575d6a01ad XOR=eac1aa9fd707 S=adeb7868 P=b8dd47d4 L_out=daeed036 R_out=624ca89a
+  R05 L_in=daeed036 R_in=624ca89a K=a540596055f2 E=3042595514f4 XOR=950200354106 S=8967d324 P=a1ed7424 L_out=624ca89a R_out=7b03a412
+  R06 L_in=624ca89a R_in=7b03a412 K=ff2babda285f E=3f6807d080a4 XOR=c043ac0aa8fb S=f857c8b5 P=97cd9e23 L_out=7b03a412 R_out=f58136b9
+  R07 L_in=7b03a412 R_in=f58136b9 K=a540596055f2 E=fabc029ad5f3 XOR=5ffc5bfa8001 S=b94ae241 P=01fd4ac2 L_out=f58136b9 R_out=7afeeed0
+  R08 L_in=f58136b9 R_in=7afeeed0 K=8596f7f5d6aa E=3f57fd75d6a0 XOR=bac10a80000a S=bd964c4f P=1cde5b3a L_out=7afeeed0 R_out=e95f6d83
+  R09 L_in=7afeeed0 R_in=e95f6d83 K=ff2babda285f E=f52afeb5bc07 XOR=0a01556f9458 S=400296e5 P=21708c29 L_out=e95f6d83 R_out=5b8e62f9
+  R10 L_in=e95f6d83 R_in=5b8e62f9 K=70d500152a0d E=af7c5c3057f2 XOR=dfa95c257dff S=e3d44efb P=5eb7df09 L_out=5b8e62f9 R_out=b7e8b28a
+  R11 L_in=5b8e62f9 R_in=b7e8b28a K=8596f7f5d6aa E=5aff515a5455 XOR=df69a6af82ff S=e690e19b P=4f86ab91 L_out=b7e8b28a R_out=1408c968
+  R12 L_in=b7e8b28a R_in=1408c968 K=70d500152a0d E=0a8051652b50 XOR=7a555170015d S=7a54ecb9 P=5f0d9e8b L_out=1408c968 R_out=e8e52c01
+  R13 L_in=1408c968 R_in=e8e52c01 K=ff2babda285f E=f5170a958003 XOR=0a3ca14fa85c S=48130d6c P=9c58a428 L_out=e8e52c01 R_out=88506d40
+  R14 L_in=e8e52c01 R_in=88506d40 K=70d500152a0d E=4502a035aa01 XOR=35d7a020800c S=db8a794b P=78dee9c2 L_out=88506d40 R_out=903bc5c3
+  R15 L_in=88506d40 R_in=903bc5c3 K=8596f7f5d6aa E=ca01f7e0be07 XOR=4f97001568ad S=60272448 P=8850928c L_out=903bc5c3 R_out=0000ffcc
+  R16 L_in=903bc5c3 R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=0000f0aa
+
+Pair 3: start L=406578ae R=e1452818
+  R01 L_in=406578ae R_in=e1452818 K=a540596055f2 E=702a0a9500f1 XOR=d56a53f55503 S=3d675d9f P=ba4f7a3f L_out=e1452818 R_out=fa2a0291
+  R02 L_in=e1452818 R_in=fa2a0291 K=ff2babda285f E=ff41540054a3 XOR=006affda7cfc S=ee9e5c55 P=76dc9b78 L_out=fa2a0291 R_out=9799b360
+  R03 L_in=fa2a0291 R_in=9799b360 K=a540596055f2 E=4afcf3da6b01 XOR=efbcaaba3ef3 S=051b832c P=8d606470 L_out=9799b360 R_out=774a66e1
+  R04 L_in=9799b360 R_in=774a66e1 K=8596f7f5d6aa E=baea5430d702 XOR=3f7ca3c501a8 S=1c1f60e9 P=8c5c1cd3 L_out=774a66e1 R_out=1bc5afb3
+  R05 L_in=774a66e1 R_in=1bc5afb3 K=a540596055f2 E=8f7e0bd5fda6 XOR=2a3e52b5a854 S=f8b22763 P=04faaf8e L_out=1bc5afb3 R_out=73b0c96f
+  R06 L_in=1bc5afb3 R_in=73b0c96f K=ff2babda285f E=ba7da1652b5e XOR=45560abf0301 S=a1b6d781 P=25e47b0d L_out=73b0c96f R_out=3e21d4be
+  R07 L_in=73b0c96f R_in=3e21d4be K=a540596055f2 E=1fc103ea95fc XOR=ba815a8ac00e S=ba0c2c41 P=50981aca L_out=3e21d4be R_out=2328d3a5
+  R08 L_in=3e21d4be R_in=2328d3a5 K=8596f7f5d6aa E=9069516a7d0a XOR=15ffa69faba0 S=75707de7 P=3417eebf L_out=2328d3a5 R_out=0a363a01
+  R09 L_in=2328d3a5 R_in=0a363a01 K=ff2babda285f E=8541ac1f4002 XOR=7a6a07c5685d S=7b856469 P=c81cdf8a L_out=0a363a01 R_out=eb340c2f
+  R10 L_in=0a363a01 R_in=eb340c2f K=70d500152a0d E=f569a805815f XOR=85bca810ab52 S=f91c42a9 P=0cacde43 L_out=eb340c2f R_out=069ae442
+  R11 L_in=eb340c2f R_in=069ae442 K=8596f7f5d6aa E=00d4f5708204 XOR=8542028554ae S=f26dbdc2 P=f193b2cf L_out=069ae442 R_out=1aa7bee0
+  R12 L_in=069ae442 R_in=1aa7bee0 K=70d500152a0d E=0f550fdfd700 XOR=7f800fcafd0d S=89a39a67 P=b1fa4d24 L_out=1aa7bee0 R_out=b760a966
+  R13 L_in=1aa7bee0 R_in=b760a966 K=ff2babda285f E=5aeb01552b0d XOR=a5c0aa8f0352 S=450b8719 P=8b60e858 L_out=b760a966 R_out=91c756b8
+  R14 L_in=b760a966 R_in=91c756b8 K=70d500152a0d E=4a3e0eaad5f1 XOR=3aeb0ebffffc S=813addc5 P=35d4686d L_out=91c756b8 R_out=82b4c10b
+  R15 L_in=91c756b8 R_in=82b4c10b K=8596f7f5d6aa E=c055a9602857 XOR=45c35e95fefd S=a56fc826 P=91c75674 L_out=82b4c10b R_out=000000cc
+  R16 L_in=82b4c10b R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=00fff0aa
+
+Pair 4: start L=8af11703 R=cbe2a955
+  R01 L_in=8af11703 R_in=cbe2a955 K=a540596055f2 E=e57f05552aab XOR=403f5c357f59 S=3d24de30 P=332c561e L_out=cbe2a955 R_out=b9dd411d
+  R02 L_in=cbe2a955 R_in=b9dd411d K=ff2babda285f E=df3efaa028fb XOR=2015517a00a4 S=235499b4 P=77017621 L_out=b9dd411d R_out=bce3df74
+  R03 L_in=b9dd411d R_in=bce3df74 K=a540596055f2 E=5f9707efeba9 XOR=fad75e8fbe5b S=04ff80ee P=8d531575 L_out=bce3df74 R_out=348e5468
+  R04 L_in=bce3df74 R_in=348e5468 K=8596f7f5d6aa E=1a945c2a8350 XOR=9f02abdf55fa S=253191c3 P=a5126a15 L_out=348e5468 R_out=19f1b561
+  R05 L_in=348e5468 R_in=19f1b561 K=a540596055f2 E=8f3fa3daab02 XOR=2a7ffabafef0 S=f1c28a20 P=11e1c702 L_out=19f1b561 R_out=256f936a
+  R06 L_in=19f1b561 R_in=256f936a K=ff2babda285f E=10ab5fca6b54 XOR=ef80f410430b S=09734a83 P=946f4805 L_out=256f936a R_out=8d9efd64
+  R07 L_in=256f936a R_in=8d9efd64 K=a540596055f2 E=45bcfd7fab09 XOR=e0fca41ffefb S=3e19cd25 P=d50c2e7a L_out=8d9efd64 R_out=f063bd10
+  R08 L_in=8d9efd64 R_in=f063bd10 K=8596f7f5d6aa E=7a0307dfa8a1 XOR=ff95f02a7e0b S=d0efac03 P=91c399ce L_out=f063bd10 R_out=1c5d64aa
+  R09 L_in=f063bd10 R_in=1c5d64aa K=ff2babda285f E=0f82fab09554 XOR=f0a9516abd0b S=5bd40563 P=441bfd0a L_out=1c5d64aa R_out=b478401a
+  R10 L_in=1c5d64aa R_in=b478401a K=70d500152a0d E=5a83f02000f5 XOR=2a56f0352af8 S=fabfdd4f P=fddebb6e L_out=b478401a R_out=e183dfc4
+  R11 L_in=b478401a R_in=e183dfc4 K=8596f7f5d6aa E=703c07effe09 XOR=f5aaf01a28a3 S=609f1e41 P=b4709b48 L_out=e183dfc4 R_out=0008db52
+  R12 L_in=e183dfc4 R_in=0008db52 K=70d500152a0d E=0000516f6aa4 XOR=70d5517a40a9 S=08549fb4 P=37293429 L_out=0008db52 R_out=d6aaebed
+  R13 L_in=0008db52 R_in=d6aaebed K=ff2babda285f E=ead555757f5b XOR=15fefeaf5704 S=7554e168 P=0d15f692 L_out=d6aaebed R_out=0d1d2dc0
+  R14 L_in=d6aaebed R_in=0d1d2dc0 K=70d500152a0d E=05a8fa95be00 XOR=757dfa80940d S=3a324737 P=466e2e2e L_out=0d1d2dc0 R_out=90c4c5c3
+  R15 L_in=0d1d2dc0 R_in=90c4c5c3 K=8596f7f5d6aa E=ca160960be07 XOR=4f80fe9568ad S=6974c448 P=0d1dd20c L_out=90c4c5c3 R_out=0000ffcc
+  R16 L_in=90c4c5c3 R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=00fff0aa
+IP^-1 pair 1: 0000f0aa000000cc -> 0001020304050607
+IP^-1 pair 2: 0000f0aa0000ffcc -> 08090a0b0c0d0e0f
+IP^-1 pair 3: 00fff0aa000000cc -> 1011121314151617
+IP^-1 pair 4: 00fff0aa0000ffcc -> 18191a1b1c1d1e1f
+
+ciphertext: 3580ef0ecda4451f5b17bf70522c9cbab001310f069df4819fe506c81638b2f8
+decrypted : 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+encryption: PASS   decryption: PASS
+
+======================================================================
+TC-04  key id: K-INC
+======================================================================
+master key: 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+plaintext : 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1e
+M-Seg1..8 : 00010203 04050607 08090a0b 0c0d0e0f 10111213 14151617 18191a1b 1c1d1e1e
+
+-- Key schedule --
+  K01 segs=(1,2) Ea=800002804006 Eb=80800a80c00e XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K02 segs=(2,3) Ea=80800a80c00e Eb=850052854056 XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K03 segs=(3,4) Ea=850052854056 Eb=85805a85c05e XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K04 segs=(4,5) Ea=85805a85c05e Eb=8a00a28a40a6 XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K05 segs=(5,6) Ea=8a00a28a40a6 Eb=8a80aa8ac0ae XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K06 segs=(6,7) Ea=8a80aa8ac0ae Eb=8f00f28f40f6 XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K07 segs=(7,8) Ea=8f00f28f40f6 Eb=8f80fa8fc0fe XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K08 segs=(8,1) Ea=8f80fa8fc0fe Eb=800002804006 XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K09 segs=(1,4) Ea=800002804006 Eb=85805a85c05e XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K10 segs=(2,5) Ea=80800a80c00e Eb=8a00a28a40a6 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K11 segs=(3,6) Ea=850052854056 Eb=8a80aa8ac0ae XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K12 segs=(4,7) Ea=85805a85c05e Eb=8f00f28f40f6 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K13 segs=(5,8) Ea=8a00a28a40a6 Eb=8f80fa8fc0fe XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K14 segs=(6,1) Ea=8a80aa8ac0ae Eb=800002804006 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K15 segs=(7,2) Ea=8f00f28f40f6 Eb=80800a80c00e XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K16 segs=(8,3) Ea=8f80fa8fc0fe Eb=850052854056 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+
+-- Encryption --
+IP pair 1: 0001020304050607 -> 0000f0aa000000cc
+IP pair 2: 08090a0b0c0d0e0f -> 0000f0aa0000ffcc
+IP pair 3: 1011121314151617 -> 00fff0aa000000cc
+IP pair 4: 18191a1b1c1d1e1e -> 00fff02a0000ffcc
+
+Pair 1: start L=0000f0aa R=000000cc
+  R01 L_in=0000f0aa R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=824bc10b
+  R02 L_in=000000cc R_in=824bc10b K=8596f7f5d6aa E=c04257e02857 XOR=45d4a015fefd S=abda2826 P=54cb47e0 L_out=824bc10b R_out=54cb472c
+  R03 L_in=824bc10b R_in=54cb472c K=70d500152a0d E=2a9656a0e958 XOR=5a4356b5c355 S=c7652516 P=c283f0bc L_out=54cb472c R_out=40c831b7
+  R04 L_in=54cb472c R_in=40c831b7 K=ff2babda285f E=a016501a3dae XOR=5f3dfbc015f1 S=b637facf P=fdf61ab7 L_out=40c831b7 R_out=a93d5d9b
+  R05 L_in=40c831b7 R_in=a93d5d9b K=70d500152a0d E=d529faafbcf7 XOR=a5fcfaba96fa S=45f289f3 P=1753ed15 L_out=a93d5d9b R_out=579bdca2
+  R06 L_in=a93d5d9b R_in=579bdca2 K=8596f7f5d6aa E=2afcf7ef9504 XOR=af6a001a43ae S=96871fd2 P=f2f2311b L_out=579bdca2 R_out=5bcf6c80
+  R07 L_in=579bdca2 R_in=5bcf6c80 K=70d500152a0d E=2f7e5eb59400 XOR=5fab5ea0be0d S=b38fac07 P=d1c25bea L_out=5bcf6c80 R_out=86598748
+  R08 L_in=5bcf6c80 R_in=86598748 K=ff2babda285f E=40c2f3c0ea51 XOR=bfe9581ac20e S=7fdb1cf1 P=f659cf5b L_out=86598748 R_out=ad96a3db
+  R09 L_in=86598748 R_in=ad96a3db K=8596f7f5d6aa E=d5bcad507ef7 XOR=502a5aa5a85d S=616c1769 P=2831fe4c L_out=ad96a3db R_out=ae687904
+  R10 L_in=ad96a3db R_in=ae687904 K=a540596055f2 E=55c3503f2809 XOR=f083095f7dfb S=56f6a7f5 P=4771bdbf L_out=ae687904 R_out=eae71e64
+  R11 L_in=ae687904 R_in=eae71e64 K=ff2babda285f E=75570e8fc309 XOR=8a7ca555eb56 S=1110fbae P=3d2664a3 L_out=eae71e64 R_out=934e1da7
+  R12 L_in=eae71e64 R_in=934e1da7 K=a540596055f2 E=ca6a5c0fbd0f XOR=6f2a056fe8fd S=588b96b6 P=a36a856b L_out=934e1da7 R_out=498d9b0f
+  R13 L_in=934e1da7 R_in=498d9b0f K=8596f7f5d6aa E=a53c5bcf685e XOR=20aaac3abef4 S=2bf7652a P=cc4f778c L_out=498d9b0f R_out=5f016a2b
+  R14 L_in=498d9b0f R_in=5f016a2b K=a540596055f2 E=afe802b54156 XOR=0aa85bd514a4 S=441a06c4 P=04708079 L_out=5f016a2b R_out=4dfd1b76
+  R15 L_in=5f016a2b R_in=4dfd1b76 K=ff2babda285f E=25bffa8f6bac XOR=da94515543f3 S=7324f3ac P=6924f6a7 L_out=4dfd1b76 R_out=36259c8c
+  R16 L_in=4dfd1b76 R_in=36259c8c K=a540596055f2 E=1ac10bcf9458 XOR=bf8152afc1aa S=7902ebec P=197ce6a3 L_out=36259c8c R_out=5481fdd5
+
+Pair 2: start L=0000f0aa R=0000ffcc
+  R01 L_in=0000f0aa R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=903bc5c3
+  R02 L_in=0000ffcc R_in=903bc5c3 K=8596f7f5d6aa E=ca01f7e0be07 XOR=4f97001568ad S=60272448 P=8850928c L_out=903bc5c3 R_out=88506d40
+  R03 L_in=903bc5c3 R_in=88506d40 K=70d500152a0d E=4502a035aa01 XOR=35d7a020800c S=db8a794b P=78dee9c2 L_out=88506d40 R_out=e8e52c01
+  R04 L_in=88506d40 R_in=e8e52c01 K=ff2babda285f E=f5170a958003 XOR=0a3ca14fa85c S=48130d6c P=9c58a428 L_out=e8e52c01 R_out=1408c968
+  R05 L_in=e8e52c01 R_in=1408c968 K=70d500152a0d E=0a8051652b50 XOR=7a555170015d S=7a54ecb9 P=5f0d9e8b L_out=1408c968 R_out=b7e8b28a
+  R06 L_in=1408c968 R_in=b7e8b28a K=8596f7f5d6aa E=5aff515a5455 XOR=df69a6af82ff S=e690e19b P=4f86ab91 L_out=b7e8b28a R_out=5b8e62f9
+  R07 L_in=b7e8b28a R_in=5b8e62f9 K=70d500152a0d E=af7c5c3057f2 XOR=dfa95c257dff S=e3d44efb P=5eb7df09 L_out=5b8e62f9 R_out=e95f6d83
+  R08 L_in=5b8e62f9 R_in=e95f6d83 K=ff2babda285f E=f52afeb5bc07 XOR=0a01556f9458 S=400296e5 P=21708c29 L_out=e95f6d83 R_out=7afeeed0
+  R09 L_in=e95f6d83 R_in=7afeeed0 K=8596f7f5d6aa E=3f57fd75d6a0 XOR=bac10a80000a S=bd964c4f P=1cde5b3a L_out=7afeeed0 R_out=f58136b9
+  R10 L_in=7afeeed0 R_in=f58136b9 K=a540596055f2 E=fabc029ad5f3 XOR=5ffc5bfa8001 S=b94ae241 P=01fd4ac2 L_out=f58136b9 R_out=7b03a412
+  R11 L_in=f58136b9 R_in=7b03a412 K=ff2babda285f E=3f6807d080a4 XOR=c043ac0aa8fb S=f857c8b5 P=97cd9e23 L_out=7b03a412 R_out=624ca89a
+  R12 L_in=7b03a412 R_in=624ca89a K=a540596055f2 E=3042595514f4 XOR=950200354106 S=8967d324 P=a1ed7424 L_out=624ca89a R_out=daeed036
+  R13 L_in=624ca89a R_in=daeed036 K=8596f7f5d6aa E=6f575d6a01ad XOR=eac1aa9fd707 S=adeb7868 P=b8dd47d4 L_out=daeed036 R_out=da91ef4e
+  R14 L_in=daeed036 R_in=da91ef4e K=a540596055f2 E=6f54a3f5ea5d XOR=ca14fa95bfaf S=cd82cb2d P=19eced30 L_out=da91ef4e R_out=c3023d06
+  R15 L_in=da91ef4e R_in=c3023d06 K=ff2babda285f E=6068041fa80d XOR=9f43afc58052 S=2c586ed9 P=1e3d0ad9 L_out=c3023d06 R_out=c4ace597
+  R16 L_in=c3023d06 R_in=c4ace597 K=a540596055f2 E=e0955970bcaf XOR=45d50010e95d S=abc748d9 P=dadd5b01 L_out=c4ace597 R_out=19df6607
+
+Pair 3: start L=00fff0aa R=000000cc
+  R01 L_in=00fff0aa R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=82b4c10b
+  R02 L_in=000000cc R_in=82b4c10b K=8596f7f5d6aa E=c055a9602857 XOR=45c35e95fefd S=a56fc826 P=91c75674 L_out=82b4c10b R_out=91c756b8
+  R03 L_in=82b4c10b R_in=91c756b8 K=70d500152a0d E=4a3e0eaad5f1 XOR=3aeb0ebffffc S=813addc5 P=35d4686d L_out=91c756b8 R_out=b760a966
+  R04 L_in=91c756b8 R_in=b760a966 K=ff2babda285f E=5aeb01552b0d XOR=a5c0aa8f0352 S=450b8719 P=8b60e858 L_out=b760a966 R_out=1aa7bee0
+  R05 L_in=b760a966 R_in=1aa7bee0 K=70d500152a0d E=0f550fdfd700 XOR=7f800fcafd0d S=89a39a67 P=b1fa4d24 L_out=1aa7bee0 R_out=069ae442
+  R06 L_in=1aa7bee0 R_in=069ae442 K=8596f7f5d6aa E=00d4f5708204 XOR=8542028554ae S=f26dbdc2 P=f193b2cf L_out=069ae442 R_out=eb340c2f
+  R07 L_in=069ae442 R_in=eb340c2f K=70d500152a0d E=f569a805815f XOR=85bca810ab52 S=f91c42a9 P=0cacde43 L_out=eb340c2f R_out=0a363a01
+  R08 L_in=eb340c2f R_in=0a363a01 K=ff2babda285f E=8541ac1f4002 XOR=7a6a07c5685d S=7b856469 P=c81cdf8a L_out=0a363a01 R_out=2328d3a5
+  R09 L_in=0a363a01 R_in=2328d3a5 K=8596f7f5d6aa E=9069516a7d0a XOR=15ffa69faba0 S=75707de7 P=3417eebf L_out=2328d3a5 R_out=3e21d4be
+  R10 L_in=2328d3a5 R_in=3e21d4be K=a540596055f2 E=1fc103ea95fc XOR=ba815a8ac00e S=ba0c2c41 P=50981aca L_out=3e21d4be R_out=73b0c96f
+  R11 L_in=3e21d4be R_in=73b0c96f K=ff2babda285f E=ba7da1652b5e XOR=45560abf0301 S=a1b6d781 P=25e47b0d L_out=73b0c96f R_out=1bc5afb3
+  R12 L_in=73b0c96f R_in=1bc5afb3 K=a540596055f2 E=8f7e0bd5fda6 XOR=2a3e52b5a854 S=f8b22763 P=04faaf8e L_out=1bc5afb3 R_out=774a66e1
+  R13 L_in=1bc5afb3 R_in=774a66e1 K=8596f7f5d6aa E=baea5430d702 XOR=3f7ca3c501a8 S=1c1f60e9 P=8c5c1cd3 L_out=774a66e1 R_out=9799b360
+  R14 L_in=774a66e1 R_in=9799b360 K=a540596055f2 E=4afcf3da6b01 XOR=efbcaaba3ef3 S=051b832c P=8d606470 L_out=9799b360 R_out=fa2a0291
+  R15 L_in=9799b360 R_in=fa2a0291 K=ff2babda285f E=ff41540054a3 XOR=006affda7cfc S=ee9e5c55 P=76dc9b78 L_out=fa2a0291 R_out=e1452818
+  R16 L_in=fa2a0291 R_in=e1452818 K=a540596055f2 E=702a0a9500f1 XOR=d56a53f55503 S=3d675d9f P=ba4f7a3f L_out=e1452818 R_out=406578ae
+
+Pair 4: start L=00fff02a R=0000ffcc
+  R01 L_in=00fff02a R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=90c4c543
+  R02 L_in=0000ffcc R_in=90c4c543 K=8596f7f5d6aa E=ca160960aa07 XOR=4f80fe957cad S=6974cef8 P=1f3dd60d L_out=90c4c543 R_out=1f3d29c1
+  R03 L_in=90c4c543 R_in=1f3d29c1 K=70d500152a0d E=8fe9fa953e02 XOR=ff3cfa80140f S=d6f24a34 P=56e58536 L_out=1f3d29c1 R_out=c6214075
+  R04 L_in=1f3d29c1 R_in=c6214075 K=ff2babda285f E=e0c102a003ab XOR=1feaa97a2bf4 S=4ffa9e7a P=7f7bc55c L_out=c6214075 R_out=6046ec9d
+  R05 L_in=c6214075 R_in=6046ec9d K=70d500152a0d E=b0020d7594fa XOR=c0d70d60bef7 S=f820dc20 P=318c860e L_out=6046ec9d R_out=f7adc67b
+  R06 L_in=6046ec9d R_in=f7adc67b K=8596f7f5d6aa E=fafd5be0c3f7 XOR=7f6bac15155d S=86072659 P=caf01898 L_out=f7adc67b R_out=aab6f405
+  R07 L_in=f7adc67b R_in=aab6f405 K=70d500152a0d E=d555ad7a800b XOR=a580ad6faa06 S=4c0d9dc4 P=b118b079 L_out=aab6f405 R_out=46b57602
+  R08 L_in=aab6f405 R_in=46b57602 K=ff2babda285f E=20d5aabac004 XOR=dffe0160e85b S=e95dd86e P=bd9fd660 L_out=46b57602 R_out=17292265
+  R09 L_in=46b57602 R_in=17292265 K=8596f7f5d6aa E=8ae95290430a XOR=0f7fa56595a0 S=fc703077 P=269b8eb6 L_out=17292265 R_out=602ef8b4
+  R10 L_in=17292265 R_in=602ef8b4 K=a540596055f2 E=30015d7f15a8 XOR=9541041f405a S=829ec4d0 P=47d41149 L_out=602ef8b4 R_out=50fd332c
+  R11 L_in=602ef8b4 R_in=50fd332c K=ff2babda285f E=2a17fa9a6958 XOR=d53c51404107 S=30448a28 P=19211602 L_out=50fd332c R_out=790feeb6
+  R12 L_in=50fd332c R_in=790feeb6 K=a540596055f2 E=3f285ff5d5ac XOR=9a680695805e S=8bd3ced7 P=d7ff4929 L_out=790feeb6 R_out=87027a05
+  R13 L_in=790feeb6 R_in=87027a05 K=8596f7f5d6aa E=c0e8043f400b XOR=457ef3ca96a1 S=aa5499a2 P=758b3601 L_out=87027a05 R_out=0c84d8b7
+  R14 L_in=87027a05 R_in=0c84d8b7 K=a540596055f2 E=8594096f15ae XOR=20d4500f405c S=2821b4dc P=ab1802ad L_out=0c84d8b7 R_out=2c1a78a8
+  R15 L_in=0c84d8b7 R_in=2c1a78a8 K=ff2babda285f E=1580f43f1550 XOR=eaab5fe53d0f S=a489a164 P=819027f0 L_out=2c1a78a8 R_out=8d14ff47
+  R16 L_in=2c1a78a8 R_in=8d14ff47 K=a540596055f2 E=c5a8a97fea0f XOR=60e8f01fbffd S=54afc0c6 P=81569177 L_out=8d14ff47 R_out=ad4ce9df
+IP^-1 pair 1: 5481fdd536259c8c -> 3580ef0ecda4451f
+IP^-1 pair 2: 19df6607c4ace597 -> 5b17bf70522c9cba
+IP^-1 pair 3: 406578aee1452818 -> b001310f069df481
+IP^-1 pair 4: ad4ce9df8d14ff47 -> cf0bfbdd294c1fcd
+
+-- Decryption --
+IP pair 1: 3580ef0ecda4451f -> 5481fdd536259c8c
+IP pair 2: 5b17bf70522c9cba -> 19df6607c4ace597
+IP pair 3: b001310f069df481 -> 406578aee1452818
+IP pair 4: cf0bfbdd294c1fcd -> ad4ce9df8d14ff47
+
+Pair 1: start L=5481fdd5 R=36259c8c
+  R01 L_in=5481fdd5 R_in=36259c8c K=a540596055f2 E=1ac10bcf9458 XOR=bf8152afc1aa S=7902ebec P=197ce6a3 L_out=36259c8c R_out=4dfd1b76
+  R02 L_in=36259c8c R_in=4dfd1b76 K=ff2babda285f E=25bffa8f6bac XOR=da94515543f3 S=7324f3ac P=6924f6a7 L_out=4dfd1b76 R_out=5f016a2b
+  R03 L_in=4dfd1b76 R_in=5f016a2b K=a540596055f2 E=afe802b54156 XOR=0aa85bd514a4 S=441a06c4 P=04708079 L_out=5f016a2b R_out=498d9b0f
+  R04 L_in=5f016a2b R_in=498d9b0f K=8596f7f5d6aa E=a53c5bcf685e XOR=20aaac3abef4 S=2bf7652a P=cc4f778c L_out=498d9b0f R_out=934e1da7
+  R05 L_in=498d9b0f R_in=934e1da7 K=a540596055f2 E=ca6a5c0fbd0f XOR=6f2a056fe8fd S=588b96b6 P=a36a856b L_out=934e1da7 R_out=eae71e64
+  R06 L_in=934e1da7 R_in=eae71e64 K=ff2babda285f E=75570e8fc309 XOR=8a7ca555eb56 S=1110fbae P=3d2664a3 L_out=eae71e64 R_out=ae687904
+  R07 L_in=eae71e64 R_in=ae687904 K=a540596055f2 E=55c3503f2809 XOR=f083095f7dfb S=56f6a7f5 P=4771bdbf L_out=ae687904 R_out=ad96a3db
+  R08 L_in=ae687904 R_in=ad96a3db K=8596f7f5d6aa E=d5bcad507ef7 XOR=502a5aa5a85d S=616c1769 P=2831fe4c L_out=ad96a3db R_out=86598748
+  R09 L_in=ad96a3db R_in=86598748 K=ff2babda285f E=40c2f3c0ea51 XOR=bfe9581ac20e S=7fdb1cf1 P=f659cf5b L_out=86598748 R_out=5bcf6c80
+  R10 L_in=86598748 R_in=5bcf6c80 K=70d500152a0d E=2f7e5eb59400 XOR=5fab5ea0be0d S=b38fac07 P=d1c25bea L_out=5bcf6c80 R_out=579bdca2
+  R11 L_in=5bcf6c80 R_in=579bdca2 K=8596f7f5d6aa E=2afcf7ef9504 XOR=af6a001a43ae S=96871fd2 P=f2f2311b L_out=579bdca2 R_out=a93d5d9b
+  R12 L_in=579bdca2 R_in=a93d5d9b K=70d500152a0d E=d529faafbcf7 XOR=a5fcfaba96fa S=45f289f3 P=1753ed15 L_out=a93d5d9b R_out=40c831b7
+  R13 L_in=a93d5d9b R_in=40c831b7 K=ff2babda285f E=a016501a3dae XOR=5f3dfbc015f1 S=b637facf P=fdf61ab7 L_out=40c831b7 R_out=54cb472c
+  R14 L_in=40c831b7 R_in=54cb472c K=70d500152a0d E=2a9656a0e958 XOR=5a4356b5c355 S=c7652516 P=c283f0bc L_out=54cb472c R_out=824bc10b
+  R15 L_in=54cb472c R_in=824bc10b K=8596f7f5d6aa E=c04257e02857 XOR=45d4a015fefd S=abda2826 P=54cb47e0 L_out=824bc10b R_out=000000cc
+  R16 L_in=824bc10b R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=0000f0aa
+
+Pair 2: start L=19df6607 R=c4ace597
+  R01 L_in=19df6607 R_in=c4ace597 K=a540596055f2 E=e0955970bcaf XOR=45d50010e95d S=abc748d9 P=dadd5b01 L_out=c4ace597 R_out=c3023d06
+  R02 L_in=c4ace597 R_in=c3023d06 K=ff2babda285f E=6068041fa80d XOR=9f43afc58052 S=2c586ed9 P=1e3d0ad9 L_out=c3023d06 R_out=da91ef4e
+  R03 L_in=c3023d06 R_in=da91ef4e K=a540596055f2 E=6f54a3f5ea5d XOR=ca14fa95bfaf S=cd82cb2d P=19eced30 L_out=da91ef4e R_out=daeed036
+  R04 L_in=da91ef4e R_in=daeed036 K=8596f7f5d6aa E=6f575d6a01ad XOR=eac1aa9fd707 S=adeb7868 P=b8dd47d4 L_out=daeed036 R_out=624ca89a
+  R05 L_in=daeed036 R_in=624ca89a K=a540596055f2 E=3042595514f4 XOR=950200354106 S=8967d324 P=a1ed7424 L_out=624ca89a R_out=7b03a412
+  R06 L_in=624ca89a R_in=7b03a412 K=ff2babda285f E=3f6807d080a4 XOR=c043ac0aa8fb S=f857c8b5 P=97cd9e23 L_out=7b03a412 R_out=f58136b9
+  R07 L_in=7b03a412 R_in=f58136b9 K=a540596055f2 E=fabc029ad5f3 XOR=5ffc5bfa8001 S=b94ae241 P=01fd4ac2 L_out=f58136b9 R_out=7afeeed0
+  R08 L_in=f58136b9 R_in=7afeeed0 K=8596f7f5d6aa E=3f57fd75d6a0 XOR=bac10a80000a S=bd964c4f P=1cde5b3a L_out=7afeeed0 R_out=e95f6d83
+  R09 L_in=7afeeed0 R_in=e95f6d83 K=ff2babda285f E=f52afeb5bc07 XOR=0a01556f9458 S=400296e5 P=21708c29 L_out=e95f6d83 R_out=5b8e62f9
+  R10 L_in=e95f6d83 R_in=5b8e62f9 K=70d500152a0d E=af7c5c3057f2 XOR=dfa95c257dff S=e3d44efb P=5eb7df09 L_out=5b8e62f9 R_out=b7e8b28a
+  R11 L_in=5b8e62f9 R_in=b7e8b28a K=8596f7f5d6aa E=5aff515a5455 XOR=df69a6af82ff S=e690e19b P=4f86ab91 L_out=b7e8b28a R_out=1408c968
+  R12 L_in=b7e8b28a R_in=1408c968 K=70d500152a0d E=0a8051652b50 XOR=7a555170015d S=7a54ecb9 P=5f0d9e8b L_out=1408c968 R_out=e8e52c01
+  R13 L_in=1408c968 R_in=e8e52c01 K=ff2babda285f E=f5170a958003 XOR=0a3ca14fa85c S=48130d6c P=9c58a428 L_out=e8e52c01 R_out=88506d40
+  R14 L_in=e8e52c01 R_in=88506d40 K=70d500152a0d E=4502a035aa01 XOR=35d7a020800c S=db8a794b P=78dee9c2 L_out=88506d40 R_out=903bc5c3
+  R15 L_in=88506d40 R_in=903bc5c3 K=8596f7f5d6aa E=ca01f7e0be07 XOR=4f97001568ad S=60272448 P=8850928c L_out=903bc5c3 R_out=0000ffcc
+  R16 L_in=903bc5c3 R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=0000f0aa
+
+Pair 3: start L=406578ae R=e1452818
+  R01 L_in=406578ae R_in=e1452818 K=a540596055f2 E=702a0a9500f1 XOR=d56a53f55503 S=3d675d9f P=ba4f7a3f L_out=e1452818 R_out=fa2a0291
+  R02 L_in=e1452818 R_in=fa2a0291 K=ff2babda285f E=ff41540054a3 XOR=006affda7cfc S=ee9e5c55 P=76dc9b78 L_out=fa2a0291 R_out=9799b360
+  R03 L_in=fa2a0291 R_in=9799b360 K=a540596055f2 E=4afcf3da6b01 XOR=efbcaaba3ef3 S=051b832c P=8d606470 L_out=9799b360 R_out=774a66e1
+  R04 L_in=9799b360 R_in=774a66e1 K=8596f7f5d6aa E=baea5430d702 XOR=3f7ca3c501a8 S=1c1f60e9 P=8c5c1cd3 L_out=774a66e1 R_out=1bc5afb3
+  R05 L_in=774a66e1 R_in=1bc5afb3 K=a540596055f2 E=8f7e0bd5fda6 XOR=2a3e52b5a854 S=f8b22763 P=04faaf8e L_out=1bc5afb3 R_out=73b0c96f
+  R06 L_in=1bc5afb3 R_in=73b0c96f K=ff2babda285f E=ba7da1652b5e XOR=45560abf0301 S=a1b6d781 P=25e47b0d L_out=73b0c96f R_out=3e21d4be
+  R07 L_in=73b0c96f R_in=3e21d4be K=a540596055f2 E=1fc103ea95fc XOR=ba815a8ac00e S=ba0c2c41 P=50981aca L_out=3e21d4be R_out=2328d3a5
+  R08 L_in=3e21d4be R_in=2328d3a5 K=8596f7f5d6aa E=9069516a7d0a XOR=15ffa69faba0 S=75707de7 P=3417eebf L_out=2328d3a5 R_out=0a363a01
+  R09 L_in=2328d3a5 R_in=0a363a01 K=ff2babda285f E=8541ac1f4002 XOR=7a6a07c5685d S=7b856469 P=c81cdf8a L_out=0a363a01 R_out=eb340c2f
+  R10 L_in=0a363a01 R_in=eb340c2f K=70d500152a0d E=f569a805815f XOR=85bca810ab52 S=f91c42a9 P=0cacde43 L_out=eb340c2f R_out=069ae442
+  R11 L_in=eb340c2f R_in=069ae442 K=8596f7f5d6aa E=00d4f5708204 XOR=8542028554ae S=f26dbdc2 P=f193b2cf L_out=069ae442 R_out=1aa7bee0
+  R12 L_in=069ae442 R_in=1aa7bee0 K=70d500152a0d E=0f550fdfd700 XOR=7f800fcafd0d S=89a39a67 P=b1fa4d24 L_out=1aa7bee0 R_out=b760a966
+  R13 L_in=1aa7bee0 R_in=b760a966 K=ff2babda285f E=5aeb01552b0d XOR=a5c0aa8f0352 S=450b8719 P=8b60e858 L_out=b760a966 R_out=91c756b8
+  R14 L_in=b760a966 R_in=91c756b8 K=70d500152a0d E=4a3e0eaad5f1 XOR=3aeb0ebffffc S=813addc5 P=35d4686d L_out=91c756b8 R_out=82b4c10b
+  R15 L_in=91c756b8 R_in=82b4c10b K=8596f7f5d6aa E=c055a9602857 XOR=45c35e95fefd S=a56fc826 P=91c75674 L_out=82b4c10b R_out=000000cc
+  R16 L_in=82b4c10b R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=00fff0aa
+
+Pair 4: start L=ad4ce9df R=8d14ff47
+  R01 L_in=ad4ce9df R_in=8d14ff47 K=a540596055f2 E=c5a8a97fea0f XOR=60e8f01fbffd S=54afc0c6 P=81569177 L_out=8d14ff47 R_out=2c1a78a8
+  R02 L_in=8d14ff47 R_in=2c1a78a8 K=ff2babda285f E=1580f43f1550 XOR=eaab5fe53d0f S=a489a164 P=819027f0 L_out=2c1a78a8 R_out=0c84d8b7
+  R03 L_in=2c1a78a8 R_in=0c84d8b7 K=a540596055f2 E=8594096f15ae XOR=20d4500f405c S=2821b4dc P=ab1802ad L_out=0c84d8b7 R_out=87027a05
+  R04 L_in=0c84d8b7 R_in=87027a05 K=8596f7f5d6aa E=c0e8043f400b XOR=457ef3ca96a1 S=aa5499a2 P=758b3601 L_out=87027a05 R_out=790feeb6
+  R05 L_in=87027a05 R_in=790feeb6 K=a540596055f2 E=3f285ff5d5ac XOR=9a680695805e S=8bd3ced7 P=d7ff4929 L_out=790feeb6 R_out=50fd332c
+  R06 L_in=790feeb6 R_in=50fd332c K=ff2babda285f E=2a17fa9a6958 XOR=d53c51404107 S=30448a28 P=19211602 L_out=50fd332c R_out=602ef8b4
+  R07 L_in=50fd332c R_in=602ef8b4 K=a540596055f2 E=30015d7f15a8 XOR=9541041f405a S=829ec4d0 P=47d41149 L_out=602ef8b4 R_out=17292265
+  R08 L_in=602ef8b4 R_in=17292265 K=8596f7f5d6aa E=8ae95290430a XOR=0f7fa56595a0 S=fc703077 P=269b8eb6 L_out=17292265 R_out=46b57602
+  R09 L_in=17292265 R_in=46b57602 K=ff2babda285f E=20d5aabac004 XOR=dffe0160e85b S=e95dd86e P=bd9fd660 L_out=46b57602 R_out=aab6f405
+  R10 L_in=46b57602 R_in=aab6f405 K=70d500152a0d E=d555ad7a800b XOR=a580ad6faa06 S=4c0d9dc4 P=b118b079 L_out=aab6f405 R_out=f7adc67b
+  R11 L_in=aab6f405 R_in=f7adc67b K=8596f7f5d6aa E=fafd5be0c3f7 XOR=7f6bac15155d S=86072659 P=caf01898 L_out=f7adc67b R_out=6046ec9d
+  R12 L_in=f7adc67b R_in=6046ec9d K=70d500152a0d E=b0020d7594fa XOR=c0d70d60bef7 S=f820dc20 P=318c860e L_out=6046ec9d R_out=c6214075
+  R13 L_in=6046ec9d R_in=c6214075 K=ff2babda285f E=e0c102a003ab XOR=1feaa97a2bf4 S=4ffa9e7a P=7f7bc55c L_out=c6214075 R_out=1f3d29c1
+  R14 L_in=c6214075 R_in=1f3d29c1 K=70d500152a0d E=8fe9fa953e02 XOR=ff3cfa80140f S=d6f24a34 P=56e58536 L_out=1f3d29c1 R_out=90c4c543
+  R15 L_in=1f3d29c1 R_in=90c4c543 K=8596f7f5d6aa E=ca160960aa07 XOR=4f80fe957cad S=6974cef8 P=1f3dd60d L_out=90c4c543 R_out=0000ffcc
+  R16 L_in=90c4c543 R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=00fff02a
+IP^-1 pair 1: 0000f0aa000000cc -> 0001020304050607
+IP^-1 pair 2: 0000f0aa0000ffcc -> 08090a0b0c0d0e0f
+IP^-1 pair 3: 00fff0aa000000cc -> 1011121314151617
+IP^-1 pair 4: 00fff02a0000ffcc -> 18191a1b1c1d1e1e
+
+ciphertext: 3580ef0ecda4451f5b17bf70522c9cbab001310f069df481cf0bfbdd294c1fcd
+decrypted : 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1e
+encryption: PASS   decryption: PASS
+
+======================================================================
+TC-05  key id: K-INC-FLIP
+======================================================================
+master key: 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1e
+plaintext : 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+M-Seg1..8 : 00010203 04050607 08090a0b 0c0d0e0f 10111213 14151617 18191a1b 1c1d1e1f
+
+-- Key schedule --
+  K01 segs=(1,2) Ea=800002804006 Eb=80800a80c00e XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K02 segs=(2,3) Ea=80800a80c00e Eb=850052854056 XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K03 segs=(3,4) Ea=850052854056 Eb=85805a85c05e XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K04 segs=(4,5) Ea=85805a85c05e Eb=8a00a28a40a6 XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K05 segs=(5,6) Ea=8a00a28a40a6 Eb=8a80aa8ac0ae XOR=008008008008 S=e6a02946 roundkey=70d500152a0d
+  K06 segs=(6,7) Ea=8a80aa8ac0ae Eb=8f00f28f40f6 XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K07 segs=(7,8) Ea=8f00f28f40f6 Eb=0f80fa8fc0fc XOR=80800800800a S=46a0294f roundkey=a0d500152a5e
+  K08 segs=(8,1) Ea=0f80fa8fc0fc Eb=800002804006 XOR=8f80f80f80fa S=c975b103 roundkey=e52babda2807
+  K09 segs=(1,4) Ea=800002804006 Eb=85805a85c05e XOR=058058058058 S=0cdbeed5 roundkey=8596f7f5d6aa
+  K10 segs=(2,5) Ea=80800a80c00e Eb=8a00a28a40a6 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K11 segs=(3,6) Ea=850052854056 Eb=8a80aa8ac0ae XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K12 segs=(4,7) Ea=85805a85c05e Eb=8f00f28f40f6 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K13 segs=(5,8) Ea=8a00a28a40a6 Eb=0f80fa8fc0fc XOR=85805805805a S=fcdbeed0 roundkey=7f96f7f5d6a1
+  K14 segs=(6,1) Ea=8a80aa8ac0ae Eb=800002804006 XOR=0a80a80a80a8 S=4a0cc2b9 roundkey=a540596055f2
+  K15 segs=(7,2) Ea=8f00f28f40f6 Eb=80800a80c00e XOR=0f80f80f80f8 S=f975b10f roundkey=ff2babda285f
+  K16 segs=(8,3) Ea=0f80fa8fc0fc Eb=850052854056 XOR=8a80a80a80aa S=1a0cc2bc roundkey=0f40596055f8
+
+-- Encryption --
+IP pair 1: 0001020304050607 -> 0000f0aa000000cc
+IP pair 2: 08090a0b0c0d0e0f -> 0000f0aa0000ffcc
+IP pair 3: 1011121314151617 -> 00fff0aa000000cc
+IP pair 4: 18191a1b1c1d1e1f -> 00fff0aa0000ffcc
+
+Pair 1: start L=0000f0aa R=000000cc
+  R01 L_in=0000f0aa R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=824bc10b
+  R02 L_in=000000cc R_in=824bc10b K=8596f7f5d6aa E=c04257e02857 XOR=45d4a015fefd S=abda2826 P=54cb47e0 L_out=824bc10b R_out=54cb472c
+  R03 L_in=824bc10b R_in=54cb472c K=70d500152a0d E=2a9656a0e958 XOR=5a4356b5c355 S=c7652516 P=c283f0bc L_out=54cb472c R_out=40c831b7
+  R04 L_in=54cb472c R_in=40c831b7 K=ff2babda285f E=a016501a3dae XOR=5f3dfbc015f1 S=b637facf P=fdf61ab7 L_out=40c831b7 R_out=a93d5d9b
+  R05 L_in=40c831b7 R_in=a93d5d9b K=70d500152a0d E=d529faafbcf7 XOR=a5fcfaba96fa S=45f289f3 P=1753ed15 L_out=a93d5d9b R_out=579bdca2
+  R06 L_in=a93d5d9b R_in=579bdca2 K=8596f7f5d6aa E=2afcf7ef9504 XOR=af6a001a43ae S=96871fd2 P=f2f2311b L_out=579bdca2 R_out=5bcf6c80
+  R07 L_in=579bdca2 R_in=5bcf6c80 K=a0d500152a5e E=2f7e5eb59400 XOR=8fab5ea0be5e S=c38face7 P=d1d2dde9 L_out=5bcf6c80 R_out=8649014b
+  R08 L_in=5bcf6c80 R_in=8649014b K=e52babda2807 E=c0c252802a57 XOR=25e9f95a0250 S=ea0cf94a P=799eb2c0 L_out=8649014b R_out=2251de40
+  R09 L_in=8649014b R_in=2251de40 K=8596f7f5d6aa E=1042a3efc200 XOR=95d4541a14aa S=8b2814cc P=6898406d L_out=2251de40 R_out=eed14126
+  R10 L_in=2251de40 R_in=eed14126 K=a540596055f2 E=75d6a2a0290d XOR=d096fbc07cff S=9fb7f25b P=effe5996 L_out=eed14126 R_out=cdaf87d6
+  R11 L_in=eed14126 R_in=cdaf87d6 K=ff2babda285f E=65bd5fc0fead XOR=9a96f41ad6f2 S=83b31ff6 P=f6f2652d L_out=cdaf87d6 R_out=1823240b
+  R12 L_in=cdaf87d6 R_in=1823240b K=a540596055f2 E=8f0106908056 XOR=2a415ff0d5a4 S=f7090974 P=d290e672 L_out=1823240b R_out=1f3f61a4
+  R13 L_in=1823240b R_in=1f3f61a4 K=7f96f7f5d6a1 E=0fe9feb03d08 XOR=707f0945eba9 S=07e65be4 P=70757535 L_out=1f3f61a4 R_out=6856513e
+  R14 L_in=1f3f61a4 R_in=6856513e K=a540596055f2 E=3502ac2a29fc XOR=9042f54a7c0e S=e8455ca1 P=b08d9e09 L_out=6856513e R_out=afb2ffad
+  R15 L_in=6856513e R_in=afb2ffad K=ff2babda285f E=d5fda57ffd5b XOR=2ad60ea5d504 S=f4ba1398 P=2ee0a357 L_out=afb2ffad R_out=46b6f269
+  R16 L_in=afb2ffad R_in=46b6f269 K=0f40596055f8 E=a0d5ad7a4352 XOR=af95f41a16aa S=90e314ac P=a8c1052f L_out=46b6f269 R_out=0773fa82
+
+Pair 2: start L=0000f0aa R=0000ffcc
+  R01 L_in=0000f0aa R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=903bc5c3
+  R02 L_in=0000ffcc R_in=903bc5c3 K=8596f7f5d6aa E=ca01f7e0be07 XOR=4f97001568ad S=60272448 P=8850928c L_out=903bc5c3 R_out=88506d40
+  R03 L_in=903bc5c3 R_in=88506d40 K=70d500152a0d E=4502a035aa01 XOR=35d7a020800c S=db8a794b P=78dee9c2 L_out=88506d40 R_out=e8e52c01
+  R04 L_in=88506d40 R_in=e8e52c01 K=ff2babda285f E=f5170a958003 XOR=0a3ca14fa85c S=48130d6c P=9c58a428 L_out=e8e52c01 R_out=1408c968
+  R05 L_in=e8e52c01 R_in=1408c968 K=70d500152a0d E=0a8051652b50 XOR=7a555170015d S=7a54ecb9 P=5f0d9e8b L_out=1408c968 R_out=b7e8b28a
+  R06 L_in=1408c968 R_in=b7e8b28a K=8596f7f5d6aa E=5aff515a5455 XOR=df69a6af82ff S=e690e19b P=4f86ab91 L_out=b7e8b28a R_out=5b8e62f9
+  R07 L_in=b7e8b28a R_in=5b8e62f9 K=a0d500152a5e E=af7c5c3057f2 XOR=0fa95c257dac S=f3d44e8e P=5ca7d32b L_out=5b8e62f9 R_out=eb4f61a1
+  R08 L_in=5b8e62f9 R_in=eb4f61a1 K=e52babda2807 E=f56a5eb03d03 XOR=1041f56a1504 S=d8950498 P=8e88910b L_out=eb4f61a1 R_out=d506f3f2
+  R09 L_in=eb4f61a1 R_in=d506f3f2 K=8596f7f5d6aa E=6aa80d7a7fa5 XOR=ef3efa8fa90f S=06528db4 P=57412439 L_out=d506f3f2 R_out=bc0e4598
+  R10 L_in=d506f3f2 R_in=bc0e4598 K=a540596055f2 E=5f805c20bcf1 XOR=fac00540e903 S=0dab88bf P=9b4a4d75 L_out=bc0e4598 R_out=4e4cbe87
+  R11 L_in=bc0e4598 R_in=4e4cbe87 K=ff2babda285f E=a5c2595fd40e XOR=5ae9f285fc51 S=c101b89c P=bb80c0a1 L_out=4e4cbe87 R_out=078e8539
+  R12 L_in=4e4cbe87 R_in=078e8539 K=a540596055f2 E=80fc5d40a9f2 XOR=25bc0420fc00 S=e9be75ad P=2cccffed L_out=078e8539 R_out=6280416a
+  R13 L_in=078e8539 R_in=6280416a K=7f96f7f5d6a1 E=305400202b54 XOR=4fc2f7d5fdf5 S=624b08f9 P=da518e41 L_out=6280416a R_out=dddf0b78
+  R14 L_in=6280416a R_in=dddf0b78 K=a540596055f2 E=6fbefe856bf1 XOR=cafea7e53e03 S=c2a6a10f P=49c2b9a4 L_out=dddf0b78 R_out=2b42f8ce
+  R15 L_in=dddf0b78 R_in=2b42f8ce K=ff2babda285f E=156a057f165c XOR=ea41aea53e03 S=a7ed110f P=e8837b74 L_out=2b42f8ce R_out=355c700c
+  R16 L_in=2b42f8ce R_in=355c700c K=0f40596055f8 E=1aaaf83a0058 XOR=15eaa15a55a0 S=7af3f277 P=e77f8fa6 L_out=355c700c R_out=cc3d7768
+
+Pair 3: start L=00fff0aa R=000000cc
+  R01 L_in=00fff0aa R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=82b4c10b
+  R02 L_in=000000cc R_in=82b4c10b K=8596f7f5d6aa E=c055a9602857 XOR=45c35e95fefd S=a56fc826 P=91c75674 L_out=82b4c10b R_out=91c756b8
+  R03 L_in=82b4c10b R_in=91c756b8 K=70d500152a0d E=4a3e0eaad5f1 XOR=3aeb0ebffffc S=813addc5 P=35d4686d L_out=91c756b8 R_out=b760a966
+  R04 L_in=91c756b8 R_in=b760a966 K=ff2babda285f E=5aeb01552b0d XOR=a5c0aa8f0352 S=450b8719 P=8b60e858 L_out=b760a966 R_out=1aa7bee0
+  R05 L_in=b760a966 R_in=1aa7bee0 K=70d500152a0d E=0f550fdfd700 XOR=7f800fcafd0d S=89a39a67 P=b1fa4d24 L_out=1aa7bee0 R_out=069ae442
+  R06 L_in=1aa7bee0 R_in=069ae442 K=8596f7f5d6aa E=00d4f5708204 XOR=8542028554ae S=f26dbdc2 P=f193b2cf L_out=069ae442 R_out=eb340c2f
+  R07 L_in=069ae442 R_in=eb340c2f K=a0d500152a5e E=f569a805815f XOR=55bca810ab01 S=c91c4271 P=06bcdc40 L_out=eb340c2f R_out=00263802
+  R08 L_in=eb340c2f R_in=00263802 K=e52babda2807 E=00010c1f0004 XOR=e52aa7c52803 S=a7f66d1f P=5ec77bbc L_out=00263802 R_out=b5f37793
+  R09 L_in=00263802 R_in=b5f37793 K=8596f7f5d6aa E=dabfa6bafca7 XOR=5f29514f2a0d S=b8d400c7 P=049b1b23 L_out=b5f37793 R_out=04bd2321
+  R10 L_in=b5f37793 R_in=04bd2321 K=a540596055f2 E=8095fa906902 XOR=25d5a3f03cf0 S=eb7f0f50 P=d6f9f24c L_out=04bd2321 R_out=630a85df
+  R11 L_in=04bd2321 R_in=630a85df K=ff2babda285f E=b0685540befe XOR=4f43fe9a96a1 S=6ca4b9a2 P=310ab795 L_out=630a85df R_out=35b794b4
+  R12 L_in=630a85df R_in=35b794b4 K=a540596055f2 E=1abdafca95a8 XOR=bffdf6aac05a S=793edcd0 P=375cd24f L_out=35b794b4 R_out=54565790
+  R13 L_in=35b794b4 R_in=54565790 K=7f96f7f5d6a1 E=2a82ac2afca0 XOR=55145bdf2a01 S=cc2a90c1 P=21d88855 L_out=54565790 R_out=146f1ce1
+  R14 L_in=54565790 R_in=146f1ce1 K=a540596055f2 E=8a835e8f9702 XOR=2fc307efc2f0 S=22f54b90 P=d6253305 L_out=146f1ce1 R_out=82736495
+  R15 L_in=146f1ce1 R_in=82736495 K=ff2babda285f E=c043a6b094ab XOR=3f680d6abcf4 S=16d0055a P=4e13211a L_out=82736495 R_out=5a7c3dfb
+  R16 L_in=82736495 R_in=5a7c3dfb K=0f40596055f8 E=af43f81fbff6 XOR=a003a17fea0e S=df5366c1 P=c4fdc89b L_out=5a7c3dfb R_out=468eac0e
+
+Pair 4: start L=00fff0aa R=0000ffcc
+  R01 L_in=00fff0aa R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=90c4c5c3
+  R02 L_in=0000ffcc R_in=90c4c5c3 K=8596f7f5d6aa E=ca160960be07 XOR=4f80fe9568ad S=6974c448 P=0d1dd20c L_out=90c4c5c3 R_out=0d1d2dc0
+  R03 L_in=90c4c5c3 R_in=0d1d2dc0 K=70d500152a0d E=05a8fa95be00 XOR=757dfa80940d S=3a324737 P=466e2e2e L_out=0d1d2dc0 R_out=d6aaebed
+  R04 L_in=0d1d2dc0 R_in=d6aaebed K=ff2babda285f E=ead555757f5b XOR=15fefeaf5704 S=7554e168 P=0d15f692 L_out=d6aaebed R_out=0008db52
+  R05 L_in=d6aaebed R_in=0008db52 K=70d500152a0d E=0000516f6aa4 XOR=70d5517a40a9 S=08549fb4 P=37293429 L_out=0008db52 R_out=e183dfc4
+  R06 L_in=0008db52 R_in=e183dfc4 K=8596f7f5d6aa E=703c07effe09 XOR=f5aaf01a28a3 S=609f1e41 P=b4709b48 L_out=e183dfc4 R_out=b478401a
+  R07 L_in=e183dfc4 R_in=b478401a K=a0d500152a5e E=5a83f02000f5 XOR=fa56f0352aab S=0abfdd3a P=ff4e354c L_out=b478401a R_out=1ecdea88
+  R08 L_in=b478401a R_in=1ecdea88 K=e52babda2807 E=0fd65bf55450 XOR=eafdf02f7c57 S=a23f779b P=eee63acd L_out=1ecdea88 R_out=5a9e7ad7
+  R09 L_in=1ecdea88 R_in=5a9e7ad7 K=8596f7f5d6aa E=af54fc3f56ae XOR=2ac20bca8004 S=fd6f9248 P=a9f9d256 L_out=5a9e7ad7 R_out=b73438de
+  R10 L_in=5a9e7ad7 R_in=b73438de K=a540596055f2 E=5ae9a81f16fd XOR=ffa9f17f430f S=d3096484 P=c084c0eb L_out=b73438de R_out=9a1aba3c
+  R11 L_in=b73438de R_in=9a1aba3c K=ff2babda285f E=4f40f55f41f9 XOR=b06b5e8569a6 S=2e8fb4d1 P=e3581bd9 L_out=9a1aba3c R_out=546c2307
+  R12 L_in=9a1aba3c R_in=546c2307 K=a540596055f2 E=aa835810680e XOR=0fc301703dfc S=f2fdeff5 P=d7b5bfef L_out=546c2307 R_out=4daf05d3
+  R13 L_in=546c2307 R_in=4daf05d3 K=7f96f7f5d6a1 E=a5bd5e80bea6 XOR=da2ba9756807 S=7e0a8418 P=4b48825a L_out=4daf05d3 R_out=1f24a15d
+  R14 L_in=4daf05d3 R_in=1f24a15d K=a540596055f2 E=8fe909502afa XOR=2aa950307f08 S=f4d1b296 P=a7a383b3 L_out=1f24a15d R_out=ea0c8660
+  R15 L_in=1f24a15d R_in=ea0c8660 K=ff2babda285f E=75405940c301 XOR=8a6bf29aeb5e S=1b71b3a7 P=e52b6ca7 L_out=ea0c8660 R_out=fa0fcdfa
+  R16 L_in=ea0c8660 R_in=fa0fcdfa K=0f40596055f8 E=7f405fe5bff5 XOR=70000685ea0d S=0fa3bbc7 P=f17a69b5 L_out=fa0fcdfa R_out=1b76efd5
+IP^-1 pair 1: 0773fa8246b6f269 -> 52fde0063c3e9e2d
+IP^-1 pair 2: cc3d7768355c700c -> 9404f673bc9d6d40
+IP^-1 pair 3: 468eac0e5a7c3dfb -> 0ad37dbfaa2ee216
+IP^-1 pair 4: 1b76efd5fa0fcdfa -> 6df63deed3969f8f
+
+-- Decryption --
+IP pair 1: 52fde0063c3e9e2d -> 0773fa8246b6f269
+IP pair 2: 9404f673bc9d6d40 -> cc3d7768355c700c
+IP pair 3: 0ad37dbfaa2ee216 -> 468eac0e5a7c3dfb
+IP pair 4: 6df63deed3969f8f -> 1b76efd5fa0fcdfa
+
+Pair 1: start L=0773fa82 R=46b6f269
+  R01 L_in=0773fa82 R_in=46b6f269 K=0f40596055f8 E=a0d5ad7a4352 XOR=af95f41a16aa S=90e314ac P=a8c1052f L_out=46b6f269 R_out=afb2ffad
+  R02 L_in=46b6f269 R_in=afb2ffad K=ff2babda285f E=d5fda57ffd5b XOR=2ad60ea5d504 S=f4ba1398 P=2ee0a357 L_out=afb2ffad R_out=6856513e
+  R03 L_in=afb2ffad R_in=6856513e K=a540596055f2 E=3502ac2a29fc XOR=9042f54a7c0e S=e8455ca1 P=b08d9e09 L_out=6856513e R_out=1f3f61a4
+  R04 L_in=6856513e R_in=1f3f61a4 K=7f96f7f5d6a1 E=0fe9feb03d08 XOR=707f0945eba9 S=07e65be4 P=70757535 L_out=1f3f61a4 R_out=1823240b
+  R05 L_in=1f3f61a4 R_in=1823240b K=a540596055f2 E=8f0106908056 XOR=2a415ff0d5a4 S=f7090974 P=d290e672 L_out=1823240b R_out=cdaf87d6
+  R06 L_in=1823240b R_in=cdaf87d6 K=ff2babda285f E=65bd5fc0fead XOR=9a96f41ad6f2 S=83b31ff6 P=f6f2652d L_out=cdaf87d6 R_out=eed14126
+  R07 L_in=cdaf87d6 R_in=eed14126 K=a540596055f2 E=75d6a2a0290d XOR=d096fbc07cff S=9fb7f25b P=effe5996 L_out=eed14126 R_out=2251de40
+  R08 L_in=eed14126 R_in=2251de40 K=8596f7f5d6aa E=1042a3efc200 XOR=95d4541a14aa S=8b2814cc P=6898406d L_out=2251de40 R_out=8649014b
+  R09 L_in=2251de40 R_in=8649014b K=e52babda2807 E=c0c252802a57 XOR=25e9f95a0250 S=ea0cf94a P=799eb2c0 L_out=8649014b R_out=5bcf6c80
+  R10 L_in=8649014b R_in=5bcf6c80 K=a0d500152a5e E=2f7e5eb59400 XOR=8fab5ea0be5e S=c38face7 P=d1d2dde9 L_out=5bcf6c80 R_out=579bdca2
+  R11 L_in=5bcf6c80 R_in=579bdca2 K=8596f7f5d6aa E=2afcf7ef9504 XOR=af6a001a43ae S=96871fd2 P=f2f2311b L_out=579bdca2 R_out=a93d5d9b
+  R12 L_in=579bdca2 R_in=a93d5d9b K=70d500152a0d E=d529faafbcf7 XOR=a5fcfaba96fa S=45f289f3 P=1753ed15 L_out=a93d5d9b R_out=40c831b7
+  R13 L_in=a93d5d9b R_in=40c831b7 K=ff2babda285f E=a016501a3dae XOR=5f3dfbc015f1 S=b637facf P=fdf61ab7 L_out=40c831b7 R_out=54cb472c
+  R14 L_in=40c831b7 R_in=54cb472c K=70d500152a0d E=2a9656a0e958 XOR=5a4356b5c355 S=c7652516 P=c283f0bc L_out=54cb472c R_out=824bc10b
+  R15 L_in=54cb472c R_in=824bc10b K=8596f7f5d6aa E=c04257e02857 XOR=45d4a015fefd S=abda2826 P=54cb47e0 L_out=824bc10b R_out=000000cc
+  R16 L_in=824bc10b R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=0000f0aa
+
+Pair 2: start L=cc3d7768 R=355c700c
+  R01 L_in=cc3d7768 R_in=355c700c K=0f40596055f8 E=1aaaf83a0058 XOR=15eaa15a55a0 S=7af3f277 P=e77f8fa6 L_out=355c700c R_out=2b42f8ce
+  R02 L_in=355c700c R_in=2b42f8ce K=ff2babda285f E=156a057f165c XOR=ea41aea53e03 S=a7ed110f P=e8837b74 L_out=2b42f8ce R_out=dddf0b78
+  R03 L_in=2b42f8ce R_in=dddf0b78 K=a540596055f2 E=6fbefe856bf1 XOR=cafea7e53e03 S=c2a6a10f P=49c2b9a4 L_out=dddf0b78 R_out=6280416a
+  R04 L_in=dddf0b78 R_in=6280416a K=7f96f7f5d6a1 E=305400202b54 XOR=4fc2f7d5fdf5 S=624b08f9 P=da518e41 L_out=6280416a R_out=078e8539
+  R05 L_in=6280416a R_in=078e8539 K=a540596055f2 E=80fc5d40a9f2 XOR=25bc0420fc00 S=e9be75ad P=2cccffed L_out=078e8539 R_out=4e4cbe87
+  R06 L_in=078e8539 R_in=4e4cbe87 K=ff2babda285f E=a5c2595fd40e XOR=5ae9f285fc51 S=c101b89c P=bb80c0a1 L_out=4e4cbe87 R_out=bc0e4598
+  R07 L_in=4e4cbe87 R_in=bc0e4598 K=a540596055f2 E=5f805c20bcf1 XOR=fac00540e903 S=0dab88bf P=9b4a4d75 L_out=bc0e4598 R_out=d506f3f2
+  R08 L_in=bc0e4598 R_in=d506f3f2 K=8596f7f5d6aa E=6aa80d7a7fa5 XOR=ef3efa8fa90f S=06528db4 P=57412439 L_out=d506f3f2 R_out=eb4f61a1
+  R09 L_in=d506f3f2 R_in=eb4f61a1 K=e52babda2807 E=f56a5eb03d03 XOR=1041f56a1504 S=d8950498 P=8e88910b L_out=eb4f61a1 R_out=5b8e62f9
+  R10 L_in=eb4f61a1 R_in=5b8e62f9 K=a0d500152a5e E=af7c5c3057f2 XOR=0fa95c257dac S=f3d44e8e P=5ca7d32b L_out=5b8e62f9 R_out=b7e8b28a
+  R11 L_in=5b8e62f9 R_in=b7e8b28a K=8596f7f5d6aa E=5aff515a5455 XOR=df69a6af82ff S=e690e19b P=4f86ab91 L_out=b7e8b28a R_out=1408c968
+  R12 L_in=b7e8b28a R_in=1408c968 K=70d500152a0d E=0a8051652b50 XOR=7a555170015d S=7a54ecb9 P=5f0d9e8b L_out=1408c968 R_out=e8e52c01
+  R13 L_in=1408c968 R_in=e8e52c01 K=ff2babda285f E=f5170a958003 XOR=0a3ca14fa85c S=48130d6c P=9c58a428 L_out=e8e52c01 R_out=88506d40
+  R14 L_in=e8e52c01 R_in=88506d40 K=70d500152a0d E=4502a035aa01 XOR=35d7a020800c S=db8a794b P=78dee9c2 L_out=88506d40 R_out=903bc5c3
+  R15 L_in=88506d40 R_in=903bc5c3 K=8596f7f5d6aa E=ca01f7e0be07 XOR=4f97001568ad S=60272448 P=8850928c L_out=903bc5c3 R_out=0000ffcc
+  R16 L_in=903bc5c3 R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=0000f0aa
+
+Pair 3: start L=468eac0e R=5a7c3dfb
+  R01 L_in=468eac0e R_in=5a7c3dfb K=0f40596055f8 E=af43f81fbff6 XOR=a003a17fea0e S=df5366c1 P=c4fdc89b L_out=5a7c3dfb R_out=82736495
+  R02 L_in=5a7c3dfb R_in=82736495 K=ff2babda285f E=c043a6b094ab XOR=3f680d6abcf4 S=16d0055a P=4e13211a L_out=82736495 R_out=146f1ce1
+  R03 L_in=82736495 R_in=146f1ce1 K=a540596055f2 E=8a835e8f9702 XOR=2fc307efc2f0 S=22f54b90 P=d6253305 L_out=146f1ce1 R_out=54565790
+  R04 L_in=146f1ce1 R_in=54565790 K=7f96f7f5d6a1 E=2a82ac2afca0 XOR=55145bdf2a01 S=cc2a90c1 P=21d88855 L_out=54565790 R_out=35b794b4
+  R05 L_in=54565790 R_in=35b794b4 K=a540596055f2 E=1abdafca95a8 XOR=bffdf6aac05a S=793edcd0 P=375cd24f L_out=35b794b4 R_out=630a85df
+  R06 L_in=35b794b4 R_in=630a85df K=ff2babda285f E=b0685540befe XOR=4f43fe9a96a1 S=6ca4b9a2 P=310ab795 L_out=630a85df R_out=04bd2321
+  R07 L_in=630a85df R_in=04bd2321 K=a540596055f2 E=8095fa906902 XOR=25d5a3f03cf0 S=eb7f0f50 P=d6f9f24c L_out=04bd2321 R_out=b5f37793
+  R08 L_in=04bd2321 R_in=b5f37793 K=8596f7f5d6aa E=dabfa6bafca7 XOR=5f29514f2a0d S=b8d400c7 P=049b1b23 L_out=b5f37793 R_out=00263802
+  R09 L_in=b5f37793 R_in=00263802 K=e52babda2807 E=00010c1f0004 XOR=e52aa7c52803 S=a7f66d1f P=5ec77bbc L_out=00263802 R_out=eb340c2f
+  R10 L_in=00263802 R_in=eb340c2f K=a0d500152a5e E=f569a805815f XOR=55bca810ab01 S=c91c4271 P=06bcdc40 L_out=eb340c2f R_out=069ae442
+  R11 L_in=eb340c2f R_in=069ae442 K=8596f7f5d6aa E=00d4f5708204 XOR=8542028554ae S=f26dbdc2 P=f193b2cf L_out=069ae442 R_out=1aa7bee0
+  R12 L_in=069ae442 R_in=1aa7bee0 K=70d500152a0d E=0f550fdfd700 XOR=7f800fcafd0d S=89a39a67 P=b1fa4d24 L_out=1aa7bee0 R_out=b760a966
+  R13 L_in=1aa7bee0 R_in=b760a966 K=ff2babda285f E=5aeb01552b0d XOR=a5c0aa8f0352 S=450b8719 P=8b60e858 L_out=b760a966 R_out=91c756b8
+  R14 L_in=b760a966 R_in=91c756b8 K=70d500152a0d E=4a3e0eaad5f1 XOR=3aeb0ebffffc S=813addc5 P=35d4686d L_out=91c756b8 R_out=82b4c10b
+  R15 L_in=91c756b8 R_in=82b4c10b K=8596f7f5d6aa E=c055a9602857 XOR=45c35e95fefd S=a56fc826 P=91c75674 L_out=82b4c10b R_out=000000cc
+  R16 L_in=82b4c10b R_in=000000cc K=70d500152a0d E=000000001658 XOR=70d500153c55 S=08c72196 P=824b31a1 L_out=000000cc R_out=00fff0aa
+
+Pair 4: start L=1b76efd5 R=fa0fcdfa
+  R01 L_in=1b76efd5 R_in=fa0fcdfa K=0f40596055f8 E=7f405fe5bff5 XOR=70000685ea0d S=0fa3bbc7 P=f17a69b5 L_out=fa0fcdfa R_out=ea0c8660
+  R02 L_in=fa0fcdfa R_in=ea0c8660 K=ff2babda285f E=75405940c301 XOR=8a6bf29aeb5e S=1b71b3a7 P=e52b6ca7 L_out=ea0c8660 R_out=1f24a15d
+  R03 L_in=ea0c8660 R_in=1f24a15d K=a540596055f2 E=8fe909502afa XOR=2aa950307f08 S=f4d1b296 P=a7a383b3 L_out=1f24a15d R_out=4daf05d3
+  R04 L_in=1f24a15d R_in=4daf05d3 K=7f96f7f5d6a1 E=a5bd5e80bea6 XOR=da2ba9756807 S=7e0a8418 P=4b48825a L_out=4daf05d3 R_out=546c2307
+  R05 L_in=4daf05d3 R_in=546c2307 K=a540596055f2 E=aa835810680e XOR=0fc301703dfc S=f2fdeff5 P=d7b5bfef L_out=546c2307 R_out=9a1aba3c
+  R06 L_in=546c2307 R_in=9a1aba3c K=ff2babda285f E=4f40f55f41f9 XOR=b06b5e8569a6 S=2e8fb4d1 P=e3581bd9 L_out=9a1aba3c R_out=b73438de
+  R07 L_in=9a1aba3c R_in=b73438de K=a540596055f2 E=5ae9a81f16fd XOR=ffa9f17f430f S=d3096484 P=c084c0eb L_out=b73438de R_out=5a9e7ad7
+  R08 L_in=b73438de R_in=5a9e7ad7 K=8596f7f5d6aa E=af54fc3f56ae XOR=2ac20bca8004 S=fd6f9248 P=a9f9d256 L_out=5a9e7ad7 R_out=1ecdea88
+  R09 L_in=5a9e7ad7 R_in=1ecdea88 K=e52babda2807 E=0fd65bf55450 XOR=eafdf02f7c57 S=a23f779b P=eee63acd L_out=1ecdea88 R_out=b478401a
+  R10 L_in=1ecdea88 R_in=b478401a K=a0d500152a5e E=5a83f02000f5 XOR=fa56f0352aab S=0abfdd3a P=ff4e354c L_out=b478401a R_out=e183dfc4
+  R11 L_in=b478401a R_in=e183dfc4 K=8596f7f5d6aa E=703c07effe09 XOR=f5aaf01a28a3 S=609f1e41 P=b4709b48 L_out=e183dfc4 R_out=0008db52
+  R12 L_in=e183dfc4 R_in=0008db52 K=70d500152a0d E=0000516f6aa4 XOR=70d5517a40a9 S=08549fb4 P=37293429 L_out=0008db52 R_out=d6aaebed
+  R13 L_in=0008db52 R_in=d6aaebed K=ff2babda285f E=ead555757f5b XOR=15fefeaf5704 S=7554e168 P=0d15f692 L_out=d6aaebed R_out=0d1d2dc0
+  R14 L_in=d6aaebed R_in=0d1d2dc0 K=70d500152a0d E=05a8fa95be00 XOR=757dfa80940d S=3a324737 P=466e2e2e L_out=0d1d2dc0 R_out=90c4c5c3
+  R15 L_in=0d1d2dc0 R_in=90c4c5c3 K=8596f7f5d6aa E=ca160960be07 XOR=4f80fe9568ad S=6974c448 P=0d1dd20c L_out=90c4c5c3 R_out=0000ffcc
+  R16 L_in=90c4c5c3 R_in=0000ffcc K=70d500152a0d E=0000017ffe58 XOR=70d5016ad455 S=08cd0fe6 P=903b3569 L_out=0000ffcc R_out=00fff0aa
+IP^-1 pair 1: 0000f0aa000000cc -> 0001020304050607
+IP^-1 pair 2: 0000f0aa0000ffcc -> 08090a0b0c0d0e0f
+IP^-1 pair 3: 00fff0aa000000cc -> 1011121314151617
+IP^-1 pair 4: 00fff0aa0000ffcc -> 18191a1b1c1d1e1f
+
+ciphertext: 52fde0063c3e9e2d9404f673bc9d6d400ad37dbfaa2ee2166df63deed3969f8f
+decrypted : 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+encryption: PASS   decryption: PASS
+
+SUMMARY
+TC-01  encryption: PASS  decryption: PASS
+  ciphertext: 9489cf14faa93ac99489cf14faa93ac99489cf14faa93ac99489cf14faa93ac9
+TC-02  encryption: PASS  decryption: PASS
+  ciphertext: e9890a768d142cc5e9890a768d142cc5e9890a768d142cc5e9890a768d142cc5
+TC-03  encryption: PASS  decryption: PASS
+  ciphertext: 3580ef0ecda4451f5b17bf70522c9cbab001310f069df4819fe506c81638b2f8
+TC-04  encryption: PASS  decryption: PASS
+  ciphertext: 3580ef0ecda4451f5b17bf70522c9cbab001310f069df481cf0bfbdd294c1fcd
+TC-05  encryption: PASS  decryption: PASS
+  ciphertext: 52fde0063c3e9e2d9404f673bc9d6d400ad37dbfaa2ee2166df63deed3969f8f
+
+Invalid input tests
+  PASS  plaintext too short: plaintext must be exactly 64 hex characters, got 4
+  PASS  plaintext too long: plaintext must be exactly 64 hex characters, got 66
+  PASS  non-hex plaintext: plaintext contains non-hex character(s): ['g']
+  PASS  key too short: master key must be exactly 64 hex characters, got 4
+  PASS  non-hex key: master key contains non-hex character(s): ['z', 'z', 'z']
+
+Single-bit change comparisons (out of 256 ciphertext bits)
+  TC-03 vs TC-04 (plaintext bit): 37 bits changed
+  TC-03 vs TC-05 (key bit): 136 bits changed
+
+OVERALL: PASS
